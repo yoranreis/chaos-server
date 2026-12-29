@@ -16,9 +16,11 @@ namespace ChaosLauncher
 {
     public class UpdaterEngine
     {
-        public const string LAUNCHER_VERSION = "1.0.0";
+        public const string LAUNCHER_VERSION = "2.0.0";
         private const string API_MANIFEST_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/manifest.json";
         private const string RAW_MANIFEST_URL = "https://raw.githubusercontent.com/yoranreis/chaos-server/main/manifest.json";
+        private const string API_WIKI_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/wiki.json";
+        private const string RAW_WIKI_URL = "https://raw.githubusercontent.com/yoranreis/chaos-server/main/wiki.json";
 
         private static readonly HttpClient Http = CreateHttpClient(TimeSpan.FromSeconds(25));
         private static readonly HttpClient DownloadHttp = CreateHttpClient(TimeSpan.FromMinutes(10));
@@ -30,6 +32,89 @@ namespace ChaosLauncher
         );
 
         private static string ConfigFile => Path.Combine(AppDataDir, "config.json");
+        private static string WikiCacheFile => Path.Combine(AppDataDir, "wiki_cache.json");
+
+        public static WikiDocument LoadBundledOrCachedWiki()
+        {
+            // 1. Try cached wiki (if downloaded from GitHub newer than bundled)
+            try
+            {
+                if (File.Exists(WikiCacheFile))
+                {
+                    string cached = File.ReadAllText(WikiCacheFile, Encoding.UTF8);
+                    var w = Json.Deserialize<WikiDocument>(cached);
+                    if (w != null && w.entries != null && w.entries.Count > 0) return w;
+                }
+            }
+            catch { }
+
+            // 2. Fallback to embedded Assets/wiki.json inside the .exe (instant <20ms!)
+            try
+            {
+                var uri = new Uri("pack://application:,,,/Assets/wiki.json", UriKind.Absolute);
+                var sri = System.Windows.Application.GetResourceStream(uri);
+                if (sri != null)
+                {
+                    using (var sr = new StreamReader(sri.Stream, Encoding.UTF8))
+                    {
+                        string raw = sr.ReadToEnd();
+                        var w = Json.Deserialize<WikiDocument>(raw);
+                        if (w != null && w.entries != null) return w;
+                    }
+                }
+            }
+            catch { }
+
+            return new WikiDocument();
+        }
+
+        public static async Task<WikiDocument> FetchRemoteWikiAsync(CancellationToken ct)
+        {
+            try
+            {
+                string raw = null;
+                try
+                {
+                    using (var req = new HttpRequestMessage(HttpMethod.Get, API_WIKI_URL))
+                    {
+                        req.Headers.TryAddWithoutValidation("Accept", "application/vnd.github.raw+json");
+                        using (var resp = await Http.SendAsync(req, ct))
+                        {
+                            if (resp.IsSuccessStatusCode)
+                                raw = await resp.Content.ReadAsStringAsync();
+                        }
+                    }
+                }
+                catch { }
+
+                if (string.IsNullOrWhiteSpace(raw))
+                {
+                    string url = RAW_WIKI_URL + "?t=" + DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+                    using (var resp = await Http.GetAsync(url, ct))
+                    {
+                        if (resp.IsSuccessStatusCode)
+                            raw = await resp.Content.ReadAsStringAsync();
+                    }
+                }
+
+                if (!string.IsNullOrWhiteSpace(raw))
+                {
+                    var doc = Json.Deserialize<WikiDocument>(raw);
+                    if (doc != null && doc.entries != null && doc.entries.Count > 0)
+                    {
+                        try
+                        {
+                            Directory.CreateDirectory(AppDataDir);
+                            File.WriteAllText(WikiCacheFile, raw, Encoding.UTF8);
+                        }
+                        catch { }
+                        return doc;
+                    }
+                }
+            }
+            catch { }
+            return null;
+        }
 
         private static HttpClient CreateHttpClient(TimeSpan timeout)
         {
