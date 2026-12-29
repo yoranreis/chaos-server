@@ -101,12 +101,25 @@ function Get-FileSha256($path) {
 }
 
 function Fetch-Manifest {
+    # Tenta primeiro via GitHub Contents API (sem cache de 5min do CDN!), com fallback para raw.githubusercontent.com
+    $apiUrl = "https://api.github.com/repos/yoranreis/chaos-server/contents/manifest.json"
+    try {
+        $wcApi = New-Object System.Net.WebClient
+        $wcApi.Encoding = [System.Text.Encoding]::UTF8
+        $wcApi.Headers.Add("User-Agent", "ChaosServerUpdater/$LAUNCHER_VER")
+        $wcApi.Headers.Add("Accept", "application/vnd.github.raw+json")
+        $raw = $wcApi.DownloadString($apiUrl)
+        $wcApi.Dispose()
+        return ($raw | ConvertFrom-Json)
+    } catch {}
+
     $wc = New-Object System.Net.WebClient
     $wc.Encoding = [System.Text.Encoding]::UTF8
     $wc.Headers.Add("User-Agent", "ChaosServerUpdater/$LAUNCHER_VER")
     $wc.Headers.Add("Cache-Control", "no-cache")
     $bust = [DateTime]::UtcNow.Ticks
     $raw = $wc.DownloadString("${MANIFEST_URL}?t=${bust}")
+    $wc.Dispose()
     return ($raw | ConvertFrom-Json)
 }
 
