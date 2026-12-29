@@ -1,8 +1,8 @@
 {
-  "version": "4.0",
+  "version": "4.0.1",
   "launcher_min_version": "3.0.0",
   "title": "Praia & Luau",
-  "subtitle": "309 mods • Exploração, Magia, Dragões, Tecnologia e Praia com Telão 3D",
+  "subtitle": "308 mods • Exploração, Magia, Dragões, Tecnologia e Praia com Telão 3D",
   "date": "29/12/2026",
   "server_ip": "chaos.jogar.io",
   "server_ping_host": "enx-cirion-36.enx.host",
@@ -84,7 +84,8 @@
     "InventoryParticles-*.jar",
     "shine-*.jar",
     "c2me-*.jar",
-    "sable-*.jar"
+    "sable-*.jar",
+    "supermartijn642configlib-1.1.*.jar"
   ],
   "mods": [
     {
@@ -1964,13 +1965,6 @@
       "source": "modrinth"
     },
     {
-      "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
-      "size": 207514,
-      "source": "modrinth"
-    },
-    {
       "filename": "supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
       "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/obGIXpaM/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
       "sha256": "930000a2b0781f45176d140484fdfc3c2eb4df36af7a5d633b56e3b3011e9742",
@@ -2335,7 +2329,7 @@
     "notice_tag": "PRAIA v4.0",
     "notice_text": "Novos mods de Praia & Luau no ar! Confira o guia na aba Wiki → Trilhas & Guias.",
     "funding_enabled": true,
-    "funding_title": "Servidor EnxadaHost",
+    "funding_title": "EnxadaHost",
     "funding_paid": 3,
     "funding_total": 4,
     "funding_price": "R$ 15/pessoa",

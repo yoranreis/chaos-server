@@ -1,7 +1,7 @@
 {
   "version": "4.0",
   "updated_at": "29/12/2026",
-  "total_mods": 309,
+  "total_mods": 308,
   "playable_guides": 220,
   "categories": [
     {
@@ -6521,7 +6521,7 @@
       "id": "papyrus",
       "jar": "papyrus-1.1.0-neoforge-mc1.21.jar",
       "name": "Papyrus",
-      "tagline": "Biblioteca leve de suporte usada pelo mod Benched (Mesas de Piquenique).",
+      "tagline": "Substituto oficial do SuperMartijn642 Config Lib (já traz configlib 1.2.0 embutido) usado por Benched e Rechiseled.",
       "category": "decoracao",
       "difficulty": "Fácil",
       "featured": false,
@@ -7965,27 +7965,6 @@
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
       ],
       "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLrYZi08Q%2F90488ffba720db0ac727047e5e1ebc9213f53627_96.webp&w=64&h=64&output=png"
-    },
-    {
-      "id": "supermartijn642_s_config_lib",
-      "jar": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "name": "SuperMartijn642's Config Lib",
-      "tagline": "Biblioteca de configuração usada pelo Rechiseled.",
-      "category": "biblioteca",
-      "difficulty": "Fácil",
-      "featured": false,
-      "is_library": true,
-      "jei": "",
-      "summary": "Biblioteca de configuração usada pelo Rechiseled.",
-      "getting_started": [
-        "Biblioteca técnica de suporte instalada automaticamente para outros mods funcionarem em harmonia."
-      ],
-      "first_crafts": [],
-      "progression": [],
-      "tips": [
-        "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ],
-      "icon_url": "https://cdn.modrinth.com/data/LN9BxssP/6386281c292c1365e72b340427d4d4684a73a98e.png"
     },
     {
       "id": "supermartijn642_s_core_lib",
