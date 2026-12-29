@@ -106,7 +106,7 @@ function Fetch-Manifest {
     $wc.Headers.Add("User-Agent", "ChaosServerUpdater/$LAUNCHER_VER")
     $wc.Headers.Add("Cache-Control", "no-cache")
     $bust = [DateTime]::UtcNow.Ticks
-    $raw = $wc.DownloadString("$MANIFEST_URL?t=$bust")
+    $raw = $wc.DownloadString("${MANIFEST_URL}?t=${bust}")
     return ($raw | ConvertFrom-Json)
 }
 
