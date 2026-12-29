@@ -1,0 +1,5 @@
+launcher-src/bin/
+launcher-src/obj/
+*.tmp
+*.user
+.vs/
