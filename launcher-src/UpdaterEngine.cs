@@ -16,7 +16,7 @@ namespace ChaosLauncher
 {
     public class UpdaterEngine
     {
-        public const string LAUNCHER_VERSION = "3.0.0";
+        public const string LAUNCHER_VERSION = "3.0.1";
         private const string API_MANIFEST_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/manifest.json";
         private const string RAW_MANIFEST_URL = "https://raw.githubusercontent.com/yoranreis/chaos-server/main/manifest.json";
         private const string API_WIKI_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/wiki.json";
@@ -280,7 +280,8 @@ namespace ChaosLauncher
             string modsPath,
             bool deepVerify,
             Action<int, int, string> onScanProgress = null,
-            CancellationToken ct = default)
+            CancellationToken ct = default,
+            bool strictSync = true)
         {
             return await Task.Run(() =>
             {
@@ -297,19 +298,28 @@ namespace ChaosLauncher
                     manifest.mods.Select(m => m.filename.ToLowerInvariant())
                 );
 
-                // 1. Obsolete mods to remove
-                if (dirExists && manifest.remove != null)
+                // 1. Extra / obsolete mods to remove
+                if (dirExists)
                 {
                     foreach (string fullPath in Directory.GetFiles(modsPath, "*.jar"))
                     {
                         string fn = Path.GetFileName(fullPath);
                         if (keepNames.Contains(fn.ToLowerInvariant())) continue;
-                        foreach (string pat in manifest.remove)
+
+                        if (strictSync)
                         {
-                            if (MatchesWildcard(fn, pat))
+                            // Strict mirror mode: any .jar not in official manifest.mods is removed
+                            plan.ToRemove.Add(fullPath);
+                        }
+                        else if (manifest.remove != null)
+                        {
+                            foreach (string pat in manifest.remove)
                             {
-                                plan.ToRemove.Add(fullPath);
-                                break;
+                                if (MatchesWildcard(fn, pat))
+                                {
+                                    plan.ToRemove.Add(fullPath);
+                                    break;
+                                }
                             }
                         }
                     }

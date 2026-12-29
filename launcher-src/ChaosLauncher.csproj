@@ -9,7 +9,7 @@
     <AssemblyName>ChaosLauncher</AssemblyName>
     <RootNamespace>ChaosLauncher</RootNamespace>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
-    <Version>3.0.0</Version>
+    <Version>3.0.1</Version>
     <Product>Chaos Server Launcher</Product>
     <Company>Chaos Server</Company>
     <Description>Launcher Oficial, Wiki PT-BR e Gerenciador de Shaders do Chaos Server (NeoForge 1.21.1)</Description>

@@ -462,7 +462,7 @@
                             <Grid>
                                 <StackPanel VerticalAlignment="Center">
                                     <TextBlock x:Name="TxtFooterPack" Text="Pack v4.0 • 309 mods" FontSize="11.5" FontWeight="SemiBold" Foreground="#CBD5E1"/>
-                                    <TextBlock Text="Chaos Launcher v3.0" FontFamily="{StaticResource FontMono}" FontSize="10" Foreground="#475569" Margin="0,2,0,0"/>
+                                    <TextBlock Text="Chaos Launcher v3.0.1" FontFamily="{StaticResource FontMono}" FontSize="10" Foreground="#475569" Margin="0,2,0,0"/>
                                 </StackPanel>
                                 <Button HorizontalAlignment="Right" Content="GitHub" Style="{StaticResource MiniPillBtn}" Click="BtnOpenGitHub_Click"/>
                             </Grid>
@@ -1002,6 +1002,9 @@
                                                 <TextBlock x:Name="TxtThreadCount" Text="5 threads" HorizontalAlignment="Right" FontFamily="{StaticResource FontMono}" FontSize="12" Foreground="#00E5B8"/>
                                             </Grid>
                                             <Slider x:Name="SliderThreads" Minimum="1" Maximum="8" Value="5" IsSnapToTickEnabled="True" TickFrequency="1" ValueChanged="SliderThreads_ValueChanged"/>
+                                            <CheckBox x:Name="ChkStrictSync" Style="{StaticResource DarkCheckBox}" IsChecked="True" Margin="0,14,0,0"
+                                                      Content="Sincronização Estrita: remover automaticamente qualquer mod fora dos 308 oficiais"
+                                                      Checked="ChkStrictSync_Changed" Unchecked="ChkStrictSync_Changed"/>
                                         </StackPanel>
                                     </Border>
                                 </StackPanel>
@@ -1020,7 +1023,7 @@
 
                             <StackPanel Grid.Column="0" VerticalAlignment="Center" Margin="0,0,22,0">
                                 <Grid Margin="0,0,0,8">
-                                    <TextBlock x:Name="TxtDockStatus" Text="Verificando modpack..." FontSize="13" FontWeight="SemiBold" Foreground="#F1F5F9" TextTrimming="CharacterEllipsis" Margin="0,0,180,0"/>
+                                    <TextBlock x:Name="TxtDockStatus" Text="Verificando modpack..." FontSize="13" FontWeight="SemiBold" Foreground="#F1F5F9" TextTrimming="CharacterEllipsis" Margin="0,0,112,0"/>
                                     <TextBlock x:Name="TxtDockMetrics" Text="" HorizontalAlignment="Right" FontFamily="{StaticResource FontMono}" FontSize="11.5" Foreground="#38BDF8" VerticalAlignment="Center"/>
                                 </Grid>
                                 <ProgressBar x:Name="ProgFile" Style="{StaticResource ModernProgress}" Height="4" Margin="0,0,0,5" Value="0" Foreground="#38BDF8" Background="#141E2E"/>

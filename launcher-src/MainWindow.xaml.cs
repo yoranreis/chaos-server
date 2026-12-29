@@ -57,6 +57,7 @@ namespace ChaosLauncher
             _modsPath = UpdaterEngine.DetectModsFolder(_config.ModsPath);
             if (_config.MaxParallelDownloads >= 1 && _config.MaxParallelDownloads <= 8)
                 SliderThreads.Value = _config.MaxParallelDownloads;
+            ChkStrictSync.IsChecked = _config.StrictModSync;
 
             TxtSettingsModsPath.Text = _modsPath;
             string tl = UpdaterEngine.DetectTLauncher(_config.TLauncherPath);
@@ -1163,7 +1164,8 @@ namespace ChaosLauncher
                         double pct = (checkedCount * 100.0) / Math.Max(1, total);
                         SetDockProgress(pct, pct, $"Verificando {fn}...", $"{checkedCount}/{total} SHA-256");
                     },
-                    _cts.Token
+                    _cts.Token,
+                    strictSync: _config.StrictModSync
                 );
 
                 _installedJars.Clear();
@@ -1244,7 +1246,7 @@ namespace ChaosLauncher
                 if (MinecraftNbtHelper.EnsureServerInList(_modsPath, "Chaos Server", ip, out string srvMsg))
                     AppendLog("OK", srvMsg);
 
-                _plan = await UpdaterEngine.BuildPlanAsync(_manifest, _modsPath, false, null, CancellationToken.None);
+                _plan = await UpdaterEngine.BuildPlanAsync(_manifest, _modsPath, false, null, CancellationToken.None, strictSync: _config.StrictModSync);
                 _installedJars.Clear();
                 var pendingSet = new HashSet<string>(_plan.ToDownload.Select(x => x.filename), StringComparer.OrdinalIgnoreCase);
                 foreach (var mod in _manifest.mods)
@@ -1446,17 +1448,23 @@ namespace ChaosLauncher
             }
             else
             {
-                string detail = $"{_plan.ToDownload.Count} baixar ({UpdaterEngine.FormatSize(_plan.TotalDownloadBytes)})";
-                if (_plan.ToRemove.Count > 0) detail += $" • {_plan.ToRemove.Count} remover";
-                SetDockProgress((_plan.UpToDateCount * 100.0) / Math.Max(1, _plan.TotalManagedCount), 0, $"Atualização disponível: {detail}", $"{_plan.UpToDateCount}/{_plan.TotalManagedCount} OK");
+                string detail;
+                if (_plan.ToDownload.Count > 0 && _plan.ToRemove.Count > 0)
+                    detail = $"{_plan.ToDownload.Count} baixar ({UpdaterEngine.FormatSize(_plan.TotalDownloadBytes)}) • {_plan.ToRemove.Count} remover";
+                else if (_plan.ToDownload.Count > 0)
+                    detail = $"{_plan.ToDownload.Count} baixar ({UpdaterEngine.FormatSize(_plan.TotalDownloadBytes)})";
+                else
+                    detail = $"{_plan.ToRemove.Count} mod(s) fora do pack para remover";
 
-                TxtTopBadge.Text = $"Atualização v{_manifest.version} disponível";
+                SetDockProgress((_plan.UpToDateCount * 100.0) / Math.Max(1, _plan.TotalManagedCount), 0, $"Sincronização pendente: {detail}", $"{_plan.UpToDateCount}/{_plan.TotalManagedCount} OK");
+
+                TxtTopBadge.Text = _plan.ToDownload.Count == 0 ? $"{_plan.ToRemove.Count} mod(s) extra(s) detectado(s)" : $"Atualização v{_manifest.version} disponível";
                 TxtTopContext.Text = detail;
                 BadgeSyncState.Background = BrushFromHex("#2E1420");
                 BadgeSyncState.BorderBrush = BrushFromHex("#6B2440");
                 TxtTopBadge.Foreground = BrushFromHex("#FF3B6B");
 
-                BtnPrimaryAction.Content = "⬇  ATUALIZAR";
+                BtnPrimaryAction.Content = _plan.ToDownload.Count == 0 ? "🧹  LIMPAR EXTRAS" : "⬇  ATUALIZAR";
                 BtnPrimaryAction.Background = BrushFromHex("#FF3B6B");
                 BtnPrimaryAction.Foreground = Brushes.White;
             }
@@ -1673,6 +1681,15 @@ namespace ChaosLauncher
             int v = (int)e.NewValue;
             TxtThreadCount.Text = v == 1 ? "1 thread" : $"{v} threads";
             if (_config != null) { _config.MaxParallelDownloads = v; UpdaterEngine.SaveConfig(_config); }
+        }
+
+        private async void ChkStrictSync_Changed(object sender, RoutedEventArgs e)
+        {
+            if (_config == null || !IsLoaded) return;
+            _config.StrictModSync = ChkStrictSync.IsChecked == true;
+            UpdaterEngine.SaveConfig(_config);
+            ShowToast(_config.StrictModSync ? "✓ Sincronização Estrita ativada!" : "ℹ Sincronização Estrita desativada.", _config.StrictModSync ? "#00E5B8" : "#94A3B8");
+            await CheckForUpdatesAsync(deepVerify: false);
         }
 
         private static Brush BrushFromHex(string hex)

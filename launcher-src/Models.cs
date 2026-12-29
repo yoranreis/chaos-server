@@ -85,6 +85,7 @@ namespace ChaosLauncher
         public string ModsPath { get; set; } = "";
         public string TLauncherPath { get; set; } = "";
         public int MaxParallelDownloads { get; set; } = 5;
+        public bool StrictModSync { get; set; } = true;
         public List<string> FavoriteWikiIds { get; set; } = new List<string>();
     }
 
