@@ -102,7 +102,8 @@
         "Combine as pranchas e o Tiki Bar com as luminárias do Night Lights e a churrasqueira do Camping para fazer um luau incrível!"
       ],
       "is_library": false,
-      "id": "let_s_do_beachparty"
+      "id": "let_s_do_beachparty",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FGyKzAh3l%2Ff5fc66eec8d7e331f75af09577c03d70c527a59b_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "letsdo-camping-neoforge-2.1.7.jar",
@@ -142,7 +143,8 @@
         "A churrasqueira funciona super bem junto com as carnes e comidas do Farmer's Delight e do Beachparty!"
       ],
       "is_library": false,
-      "id": "let_s_do_camping"
+      "id": "let_s_do_camping",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FuJXTNuf0%2F6207c45674a954c4736240d75b8ef252d4e59ab6_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "mineradio-neoforge-1.21.1-1.0.0.jar",
@@ -186,7 +188,8 @@
         "Links diretos do YouTube carregam ainda mais rápido do que busca por texto."
       ],
       "is_library": false,
-      "id": "mineradio_studio_jbl_tel_o"
+      "id": "mineradio_studio_jbl_tel_o",
+      "icon_url": ""
     },
     {
       "jar": "voicechat-neoforge-1.21.1-2.6.22.jar",
@@ -212,7 +215,8 @@
         "Mesmo se você conversar pelo Discord, mantenha o Voice Chat conectado (pode mutar o mic com M) para ouvir a JBL e o Telão em 3D!"
       ],
       "is_library": false,
-      "id": "simple_voice_chat"
+      "id": "simple_voice_chat",
+      "icon_url": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png"
     },
     {
       "jar": "cataclysm_spellbooks-1.1.11-1.21.jar",
@@ -247,7 +251,8 @@
         "Verifique os efeitos passivos de cada conjunto completo no JEI — usar as 4 peças dá bônus extras absurdos!"
       ],
       "is_library": false,
-      "id": "cataclysm_spellbooks"
+      "id": "cataclysm_spellbooks",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3FEg0A8D%2Fec63ffe082905379e7061cde6c53b9b7c8d40bb7_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "forbidden_arcanus-2.6.1.jar",
@@ -294,7 +299,8 @@
         "Coloque Arcane Crystal Obelisks perto da forja para encher a barra de Aureal automaticamente."
       ],
       "is_library": false,
-      "id": "forbidden_arcanus"
+      "id": "forbidden_arcanus",
+      "icon_url": "https://cdn.modrinth.com/data/MdlnLS7Q/icon.png"
     },
     {
       "jar": "goety-3.2.4.jar",
@@ -344,7 +350,8 @@
         "Se morrer usando um Arca carregado, você pode reviver no Arca em vez de perder tudo!"
       ],
       "is_library": false,
-      "id": "goety_the_dark_arts"
+      "id": "goety_the_dark_arts",
+      "icon_url": "https://cdn.modrinth.com/data/4ZVIxU8x/179387b1e0a2d3594b768b4fae8c21b1bd16c377.png"
     },
     {
       "jar": "irons_spellbooks-1.21.1-3.16.5.jar",
@@ -394,7 +401,8 @@
         "O pack tem Árvore de Habilidades Dinâmica do Iron's Spells: quanto mais você lança magias de uma escola, mais forte ela fica."
       ],
       "is_library": false,
-      "id": "iron_s_spells_n_spellbooks"
+      "id": "iron_s_spells_n_spellbooks",
+      "icon_url": "https://cdn.modrinth.com/data/s4OWxYQQ/6a1f5c6adb434a6c56c1975af6f4fbde3ba907ff.png"
     },
     {
       "jar": "malum-1.21.1-1.8.2.jar",
@@ -443,7 +451,8 @@
         "Os Totens do Malum dão buffs grátis para toda a área da base sem gastar energia!"
       ],
       "is_library": false,
-      "id": "malum"
+      "id": "malum",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FjgzwYsAN%2Fca6c59690727d39fd048b22a9be183f96c5d4d81_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "occultism-1.21.1-neoforge-1.228.0.jar",
@@ -492,7 +501,8 @@
         "O Familiar de Ganância (Greedy Familiar) coleta itens do chão a longa distância; o Familiar de Dragão aumenta muito o XP ganho!"
       ],
       "is_library": false,
-      "id": "occultism"
+      "id": "occultism",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FsbJh4AZw%2F682613d6915cc19cee17a95b73f954ae6353a515_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "spectrum-1.13.1-1.21.1-neo.jar",
@@ -530,7 +540,8 @@
         "Abra a árvore de conquistas (L) sempre que travar: ela funciona como um mapa de progressão passo a passo."
       ],
       "is_library": false,
-      "id": "spectrum"
+      "id": "spectrum",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3rc31Hgo%2F56d7be3b232cc8f7ac57a6ec38c0ce3ee2eda649_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
@@ -566,7 +577,8 @@
         "Cuidado com o Missionário (Missioner) em noites avançadas: ele lança feitiços e tem muita vida."
       ],
       "is_library": false,
-      "id": "born_in_chaos"
+      "id": "born_in_chaos",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1kcHy4de%2F2681453b4ba4b411834b0941149dd6abbe8cb3ea_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "BOMD-NeoForge-1.21-1.3.3.jar",
@@ -602,7 +614,8 @@
         "Na luta contra o Obsidilith, primeiro destrua os pilares com runas quando ele levantar escudo!"
       ],
       "is_library": false,
-      "id": "bosses_of_mass_destruction"
+      "id": "bosses_of_mass_destruction",
+      "icon_url": "https://cdn.modrinth.com/data/hFUzfDsn/00d81e9ffe285f0f0a28b08e2ab276d45f6807a9.png"
     },
     {
       "jar": "Dragon Mounts Remastered-1.21.1-1.9.2.jar",
@@ -638,7 +651,8 @@
         "Dragões do Dragon Mounts Remastered são bem mais calmos e fáceis de manobrar que os gigantes do Ice and Fire — ótimos para transporte diário!"
       ],
       "is_library": false,
-      "id": "dragon_mounts_remastered"
+      "id": "dragon_mounts_remastered",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FDUx05jFK%2F47f705a8c9a9e1245b6fd1637f3a752724e86df6_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "IceAndFireCE-1.21.1-neoforge-2.2.3.jar",
@@ -689,7 +703,8 @@
         "Use um Earplugs (protetor auricular) ao navegar perto de ilhas de Sereias para não ser puxado pela música delas!"
       ],
       "is_library": false,
-      "id": "ice_and_fire_community_edition"
+      "id": "ice_and_fire_community_edition",
+      "icon_url": ""
     },
     {
       "jar": "L_Ender's Cataclysm 1.21.1-3.33.jar",
@@ -732,7 +747,8 @@
         "Sempre use Waystones perto das arenas antes de começar a luta!"
       ],
       "is_library": false,
-      "id": "l_ender_s_cataclysm"
+      "id": "l_ender_s_cataclysm",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F46KJle7n%2F4de43b519c4b4ce09c5a3155e908da446dbf455a_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "mowziesmobs-1.21.1-1.8.2.jar",
@@ -774,7 +790,8 @@
         "Contra o Ferrous Wroughtnaut, use Combat Roll (esquiva) para passar por trás dele quando o machado prender no chão."
       ],
       "is_library": false,
-      "id": "mowzie_s_mobs"
+      "id": "mowzie_s_mobs",
+      "icon_url": "https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png"
     },
     {
       "jar": "adastra-1.21.1-1.16.26-neoforge.jar",
@@ -824,7 +841,8 @@
         "Ao pousar, segure ESPAÇO na descida da cápsula para frear e não explodir no impacto!"
       ],
       "is_library": false,
-      "id": "ad_astra_espa_o_foguetes"
+      "id": "ad_astra_espa_o_foguetes",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3ufwT9JF%2F2e903114b7d89b5e1adc7e15dcfd1ba7a1c59505_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "anvilcraft-neoforge-1.21.1-1.6.1+build.3313.jar",
@@ -864,7 +882,8 @@
         "Clique com a tecla U em cima de uma Bigorna no JEI: você vai descobrir dezenas de receitas escondidas incríveis do AnvilCraft!"
       ],
       "is_library": false,
-      "id": "anvilcraft"
+      "id": "anvilcraft",
+      "icon_url": "https://cdn.modrinth.com/data/vuISAWPc/394feb82cdd32d128b50c17c961adeee4b3a634c.png"
     },
     {
       "jar": "appliedenergistics2-19.2.20.jar",
@@ -912,7 +931,8 @@
         "No início do jogo, o Tom's Simple Storage é mais barato; quando tiver muitos recursos, migre para o AE2!"
       ],
       "is_library": false,
-      "id": "applied_energistics_2_ae2"
+      "id": "applied_energistics_2_ae2",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXxWD5pD3%2F60b001515abbf6ebf32bc2729b0ddd95d2793feb_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "create-1.21.1-6.0.10.jar",
@@ -960,7 +980,8 @@
         "No Create 6.0 temos o sistema de Logística de Pacotes (Stock Ticker & Frogports) para enviar itens pela base usando correntes!"
       ],
       "is_library": false,
-      "id": "create_engrenagens_automa_o"
+      "id": "create_engrenagens_automa_o",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLNytGWDc%2F61d716699bcf1ec42ed4926a9e1c7311be6087e2_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "enderio-8.2.15-beta.jar",
@@ -1006,7 +1027,8 @@
         "Travel Anchors + Staff of Travelling são o melhor elevador invisível para bases de vários andares!"
       ],
       "is_library": false,
-      "id": "ender_io"
+      "id": "ender_io",
+      "icon_url": "https://cdn.modrinth.com/data/49ZofO4f/b2030ea8c59bccd592dfff537987c8d4a4d43dec.png"
     },
     {
       "jar": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
@@ -1046,7 +1068,8 @@
         "Se precisar guardar o avião, quebre-o batendo com a mão/machado — ele dropa como item sem perder os upgrades!"
       ],
       "is_library": false,
-      "id": "immersive_aircraft"
+      "id": "immersive_aircraft",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fx3HZvrj6%2F08205d73c1e3e28eae9c4c6e272eaae34326e4b0_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "oritech-neoforge-1.21.1-1.2.15.jar",
@@ -1088,7 +1111,8 @@
         "As máquinas do Oritech aceitam energia RF/FE de qualquer outro mod tech do servidor (Immersive Engineering, Ender IO, NuclearCraft, etc.)!"
       ],
       "is_library": false,
-      "id": "oritech"
+      "id": "oritech",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F4sYI62kA%2Fe032cbed64099e56c1d005ab7717325247b81f07_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "[1.21.1] SecurityCraft v1.10.2.1.jar",
@@ -1134,7 +1158,8 @@
         "Sempre use o Allowlist Module se você divide a base com amigos — senão suas torretas e lasers vão atacar eles também!"
       ],
       "is_library": false,
-      "id": "securitycraft"
+      "id": "securitycraft",
+      "icon_url": "https://cdn.modrinth.com/data/v8jzRtAt/5752f0894c70259757239dd128574c44f512de3f.png"
     },
     {
       "jar": "chococraft-1.21.1-neoforge-0.11.12.jar",
@@ -1175,7 +1200,8 @@
         "Combine com BaubleMounts para guardar seu Chocobo no bolso e chamar com 1 tecla quando quiser!"
       ],
       "is_library": false,
-      "id": "chococraft"
+      "id": "chococraft",
+      "icon_url": "https://cdn.modrinth.com/data/bPTEaC7v/55950b7f7c87fd6c4359f6774e5cb89e061aa535.png"
     },
     {
       "jar": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
@@ -1210,7 +1236,8 @@
         "Crafte o Warden Helmet primeiro se puder — ele remove completamente o efeito de Escuridão (Darkness) do Warden!"
       ],
       "is_library": false,
-      "id": "deeper_and_darker"
+      "id": "deeper_and_darker",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfnAffV0n%2Fbe8023f374038c6bd8a52a0e5b2cbc4eb1a37746_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
@@ -1250,7 +1277,8 @@
         "Leve uma Waystone ao entrar na dimensão para poder ir e voltar pra casa instantaneamente!"
       ],
       "is_library": false,
-      "id": "eternal_starlight"
+      "id": "eternal_starlight",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXvcfUGfB%2F2c38d40c2f387adb8b406afd8c1f78f218a7e599_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1280,7 +1308,8 @@
         "Se uma estrutura não aparecer na lista, é porque ela só existe em outra dimensão (ex: entre no Nether ou End para procurar estruturas de lá!)."
       ],
       "is_library": false,
-      "id": "explorer_s_compass"
+      "id": "explorer_s_compass",
+      "icon_url": "https://cdn.modrinth.com/data/RV1qfVQ8/8f36254e98a4caa95684fcf4dbe72c2264c98cfc.png"
     },
     {
       "jar": "The_Undergarden-1.21.1-0.9.7.jar",
@@ -1320,7 +1349,8 @@
         "Algumas frutas da dimensão dão efeitos estranhos — fique de olho na descrição antes de comer!"
       ],
       "is_library": false,
-      "id": "the_undergarden"
+      "id": "the_undergarden",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FEjfl5qDL%2F443e97da9d964660d4e7dca17fc8e28a8e9e667f_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "waystones-neoforge-1.21.1-21.1.48.jar",
@@ -1360,7 +1390,8 @@
         "Com o addon WaystonesTeleportPets, deixe seu pet de pé (não sentado!) perto de você ao teleportar que ele viaja junto!"
       ],
       "is_library": false,
-      "id": "waystones_teleport_pets"
+      "id": "waystones_teleport_pets",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLOpKHB2A%2Fd56c030a875582aff5bab477ddcfec317a1610f0_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1385,7 +1416,8 @@
         "Quando você morre, um marcador automático 'Latest Death' é criado exatamente onde ficou seu corpo/itens!"
       ],
       "is_library": false,
-      "id": "xaero_s_minimap_world_map"
+      "id": "xaero_s_minimap_world_map",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1bokaNcj%2F354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "bettercombat-neoforge-2.4.0+1.21.1.jar",
@@ -1410,7 +1442,8 @@
         "Temos também o mod CutThrough: você pode bater em mobs através de grama alta sem ficar cortando mato sem querer!"
       ],
       "is_library": false,
-      "id": "better_combat_combat_roll"
+      "id": "better_combat_combat_roll",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F5sy6g3kz%2F4d59a2a1ddd25f977b39c89e391edc4cdc7c71ba_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "archers-neoforge-3.1.3+1.21.1.jar",
@@ -1452,7 +1485,8 @@
         "Para achar aldeões vendedores de cada classe, use os blocos de trabalho delas (confira no JEI com Just Enough Professions!)."
       ],
       "is_library": false,
-      "id": "rpg_series_archers_paladins_rogues_berserkers_wi"
+      "id": "rpg_series_archers_paladins_rogues_berserkers_wi",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FQgooUXAJ%2Fcd623d827366323dd4d604a25c4b7f74cfda353d_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "simplyswords-neoforge-1.70.2-1.21.1.jar",
@@ -1488,7 +1522,8 @@
         "Teste suas armas no Target Dummy (Boneco de Treino) na base para comparar o DPS real de cada tipo!"
       ],
       "is_library": false,
-      "id": "simply_swords_simply_more_cataclysm"
+      "id": "simply_swords_simply_more_cataclysm",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FbK3Ubu9p%2F9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "puffish_skills-0.19.2-1.21-neoforge.jar",
@@ -1512,7 +1547,8 @@
         "Lembre-se de abrir a árvore de vez em quando (tecla K) — muita gente acumula 15+ pontos sem perceber e deixa de ficar bem mais forte!"
       ],
       "is_library": false,
-      "id": "rvore_de_habilidades_pufferfish_adventurer_skill"
+      "id": "rvore_de_habilidades_pufferfish_adventurer_skill",
+      "icon_url": "https://cdn.modrinth.com/data/hqQqvaa4/03ee8cc78c05ab021cfc96664741dd66fc69e515.png"
     },
     {
       "jar": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
@@ -1558,7 +1594,8 @@
         "No JEI, com Just Enough Professions instalado, você pode pesquisar qualquer mesa de profissão de mod para ver o que aquele tipo de aldeão vende!"
       ],
       "is_library": false,
-      "id": "easy_villagers_trade_cycling_trading_post"
+      "id": "easy_villagers_trade_cycling_trading_post",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FKaov2qgi%2Fceb583c0f27eaca42f6dfbe79ddec5e6142f1766_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "functionalstorage-1.21.1-1.5.7.jar",
@@ -1598,7 +1635,8 @@
         "Sempre trave suas gavetas com a Configuration Tool (modo Lock) — assim o espaço continua reservado para aquele item!"
       ],
       "is_library": false,
-      "id": "functional_storage_gavetas_drawers"
+      "id": "functional_storage_gavetas_drawers",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FcO40ZIg3%2Fbc3267a800469a0b867a0100706543bbd02f303a_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "jei-1.21.1-neoforge-19.76.1.484.jar",
@@ -1623,7 +1661,8 @@
         "Com o Polymorph instalado, sempre que uma receita tiver conflito (ex: duas portas ou mesas diferentes), clique no ícone de círculo acima do slot de saída da bancada para alternar o item!"
       ],
       "is_library": false,
-      "id": "jei_just_enough_items_polymorph"
+      "id": "jei_just_enough_items_polymorph",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fu6dRKJwZ%2F4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
@@ -1648,7 +1687,8 @@
         "Chunks com Claim ficam protegidos contra explosões de Creeper na sua casa — reivindique a base e a área da praia!"
       ],
       "is_library": false,
-      "id": "open_parties_and_claims_prote_o_de_terreno_grupo"
+      "id": "open_parties_and_claims_prote_o_de_terreno_grupo",
+      "icon_url": "https://cdn.modrinth.com/data/gF3BGWvG/410c5443b268912b11709e7d03dd9ec3fda38ea5.png"
     },
     {
       "jar": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
@@ -1694,7 +1734,8 @@
         "Você pode colocar a mochila no chão (Shift + Clique Direito) para usar como baú compartilhado temporário numa dungeon!"
       ],
       "is_library": false,
-      "id": "sophisticated_backpacks"
+      "id": "sophisticated_backpacks",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FTyCTlI4b%2Fe31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "toms_storage-1.21-2.4.2.jar",
@@ -1741,7 +1782,8 @@
         "Não precisa de eletricidade nenhuma — funciona 100% passivo!"
       ],
       "is_library": false,
-      "id": "tom_s_simple_storage"
+      "id": "tom_s_simple_storage",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXZNI4Cpy%2F1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "exposure-neoforge-1.21.1-1.9.21.jar",
@@ -1777,7 +1819,8 @@
         "Tire uma foto em grupo na frente do Telão da Praia e pendure no mural da base!"
       ],
       "is_library": false,
-      "id": "exposure_c_mera_fotogr_fica"
+      "id": "exposure_c_mera_fotogr_fica",
+      "icon_url": "https://cdn.modrinth.com/data/hB899VmG/58e78eeca0f5185ac349e8d08a3aafdc0a96180d.gif"
     },
     {
       "jar": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -1817,7 +1860,8 @@
         "Com Display Delight, você pode colocar os pratos cozidos fisicamente em cima das mesas do restaurante/quiosque na praia!"
       ],
       "is_library": false,
-      "id": "farmer_s_delight_display_delight_spice_of_life"
+      "id": "farmer_s_delight_display_delight_spice_of_life",
+      "icon_url": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png"
     },
     {
       "jar": "nightlights-neoforge-1.21.1-1.6.1.jar",
@@ -1846,7 +1890,8 @@
         "Funciona lindamente com shaders — a luz quente à noite na areia fica surreal!"
       ],
       "is_library": false,
-      "id": "night_lights"
+      "id": "night_lights",
+      "icon_url": "https://cdn.modrinth.com/data/rGzJrU0n/9fcb42a13fd4dd328a4a802ce77738041b7f73c0.jpeg"
     },
     {
       "id": "ambientsounds_6",
@@ -1866,7 +1911,8 @@
       "progression": [],
       "tips": [
         "Você pode ajustar o volume em Opções → Música e Sons → Ambiente."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfM515JnW%2F9a8eca9c055ec1dd753a7209210fcb22a2d40ff7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "emotecraft",
@@ -1886,7 +1932,8 @@
       "progression": [],
       "tips": [
         "Confira a tecla da Roda de Emotes em Opções → Controles → Emotecraft."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FpZ2wrerK%2Feed7e2c9851392e5879c7d7cb763f142f124e6d2_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "immersive_melodies-neoforge-0.8.6+1.21.1.jar",
@@ -1921,7 +1968,8 @@
         "Clique com botão direito segurando Shift se quiser pausar ou escolher faixas específicas."
       ],
       "is_library": false,
-      "id": "immersive_melodies"
+      "id": "immersive_melodies",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FTaSmHw8V%2F0a6a64c671e15a657e18d623f2912a9b0a058809_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "patpat",
@@ -1941,7 +1989,8 @@
       "progression": [],
       "tips": [
         "Agache (Shift) + Clique Direito com a mão vazia em qualquer mob ou amigo!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fdw7LChq9%2F125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "presence_footsteps",
@@ -1961,7 +2010,8 @@
       "progression": [],
       "tips": [
         "Dá um charme gigante andando na areia da praia e nos decks de madeira!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FJIEwmDVI%2F48f0596d42ae2d4f31d3490a8ed5c777dbaf957f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "sound_physics_remastered",
@@ -1981,7 +2031,8 @@
       "progression": [],
       "tips": [
         "Funciona integrado ao Simple Voice Chat!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png"
     },
     {
       "jar": "elixirum-neoforge-1.21.1-0.2.2.jar",
@@ -2010,7 +2061,8 @@
         "Cheque as durações e níveis no JEI antes de enfrentar dragões ou chefes do Cataclysm."
       ],
       "is_library": false,
-      "id": "elixirum"
+      "id": "elixirum",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FoYe4cXFm%2F2646271323eeb0b28817c25297c8881617a4efb2_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "evilcraft-1.21.1-neoforge-1.2.103-1303.jar",
@@ -2051,7 +2103,8 @@
         "DICA OP: O Purifier do EvilCraft é a forma mais fácil do servidor de arrancar encantamentos raros de loots de dungeons e colocar na sua arma favorita!"
       ],
       "is_library": false,
-      "id": "evilcraft"
+      "id": "evilcraft",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3ANq2btA%2F4a3de92c4cab2b622027d46b5de67862ce5ef6cc_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "GoetyIron-1.21.1-NeoForge-3.2.jar",
@@ -2080,7 +2133,8 @@
         "Teste os combos de dano no Boneco de Treino (Target Dummy) na base para ver seu DPS real!"
       ],
       "is_library": false,
-      "id": "goety_iron_s_spells"
+      "id": "goety_iron_s_spells",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FtZpynDu5%2F297be901d82bd5d6c032327a5f6ad8e2ef832099_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "goety_cataclysm-1.21.1-1.8.5.jar",
@@ -2109,7 +2163,8 @@
         "Sempre verifique o tipo de altar exigido (Necroturgy, Forge, Abyssal, etc.) no Black Book antes de iniciar o ritual."
       ],
       "is_library": false,
-      "id": "goety_cataclysm"
+      "id": "goety_cataclysm",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FYwmuwbXi%2F22f14121128d63b204c3cfd037281bfc7668d731_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "hexerei-0.5.0.3.jar",
@@ -2149,7 +2204,8 @@
         "Você pode equipar uma Satchel (bolsa) direto na sua Vassoura para carregar itens extras durante voos!"
       ],
       "is_library": false,
-      "id": "hexerei"
+      "id": "hexerei",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FIQSOHVhI%2F3d2817f9902ce28a7bd5396eccbcc9061067c8c8_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "ice_and_fire_spellbooks-2.3.3-1.21.1.jar",
@@ -2184,7 +2240,8 @@
         "Magos de Fogo, Gelo ou Raio ganham um salto gigantesco de poder assim que derrotam o primeiro dragão!"
       ],
       "is_library": false,
-      "id": "ice_fire_spellbooks"
+      "id": "ice_fire_spellbooks",
+      "icon_url": ""
     },
     {
       "id": "iron_s_spells_dynamic_skill_tree",
@@ -2204,7 +2261,8 @@
       "progression": [],
       "tips": [
         "Aperte K no jogo para abrir a árvore e gastar seus pontos acumulados!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FcdEXZLO4%2F2ef9a7db281b8c0a73354a6fdbdfd8a9afed31fb_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "NaturesAura-41.10.jar",
@@ -2245,7 +2303,8 @@
         "Não drene toda a Aura de um lugar só! Se a Aura ficar negativa demais, a grama morre e efeitos estranhos acontecem — plante geradores de Aura!"
       ],
       "is_library": false,
-      "id": "nature_s_aura"
+      "id": "nature_s_aura",
+      "icon_url": "https://cdn.modrinth.com/data/4cJkN3aF/d2edf7ab7b8048f3a92df7a4963dc2ce3e3ad803.png"
     },
     {
       "id": "runes_spell_engine",
@@ -2265,7 +2324,8 @@
       "progression": [],
       "tips": [
         "Crafte o Rune Crafting Altar usando pedra + lápis-lazúli para produzir runas em grande quantidade!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FlP9Yrr1E%2Fd80117583d3b45e7e8d902e3e7e27ef15ee9b4dd_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "theurgy-1.21.1-neoforge-1.80.1.jar",
@@ -2300,7 +2360,8 @@
         "A Divination Rod no começo do jogo ajuda MUITO a encontrar minérios raros como diamante ou minérios de mods!"
       ],
       "is_library": false,
-      "id": "theurgy"
+      "id": "theurgy",
+      "icon_url": "https://cdn.modrinth.com/data/uOVMgoil/e24ffb3c0c0018fb6845943d144da833aa0aace0.png"
     },
     {
       "jar": "block_factorys_bosses-2.1.2-neo-1.21.1.jar",
@@ -2329,7 +2390,8 @@
         "Use a Explorer's Compass pesquisando por 'bosses' para achar as arenas rapidamente."
       ],
       "is_library": false,
-      "id": "block_factory_s_bosses"
+      "id": "block_factory_s_bosses",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fq2bV1Tm1%2F41d0f94487ef4a65de01026a13cc0932a7daf56f_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "champions-neoforge-21.1.1.7.jar",
@@ -2358,7 +2420,8 @@
         "Atenção ao afixo 'Reflective' (devolve parte do dano) e 'Infested' (solta traças) — use arco ou magia de longe!"
       ],
       "is_library": false,
-      "id": "champions_unofficial"
+      "id": "champions_unofficial",
+      "icon_url": "https://cdn.modrinth.com/data/VJZc5cJx/e59993633a293b71ef3d13a636168de34902b9db.png"
     },
     {
       "id": "companions",
@@ -2378,7 +2441,8 @@
       "progression": [],
       "tips": [
         "Crafte o livro guia do Companions (@companions no JEI) para aprender a invocar cada parceiro!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/ArBFNu9T/a0463a4ec7860f80b70067b9b5dd37bb29068fe8.gif"
     },
     {
       "id": "creeper_overhaul",
@@ -2398,7 +2462,8 @@
       "progression": [],
       "tips": [
         "Fique atento em cavernas e praias: Creepers de bioma ficam bem camuflados!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/MI1LWe93/d42fb7a69f1e7a86584fa1ed43520af98acec065.png"
     },
     {
       "id": "critters_and_companions",
@@ -2418,7 +2483,8 @@
       "progression": [],
       "tips": [
         "Dê peixe para Lontras (Sea Otters) na praia/oceano para pegar pérolas e fazer o Pearl Necklace (velocidade na água)!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FYd4wb5wZ%2F6a54e2ebabb89763669ba56c76a3514ca5605d3e_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "darkdoppelganger-4.6.0-1.21.1.jar",
@@ -2447,7 +2513,8 @@
         "Usar Counterspell do Iron's Spells na hora certa interrompe os golpes mais perigosos dele!"
       ],
       "is_library": false,
-      "id": "dark_doppelganger"
+      "id": "dark_doppelganger",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F2vzHL83v%2Fb8ac0dfba452fb4da87f71fb153ba8a6d1fd185c_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "enderman_overhaul",
@@ -2467,7 +2534,8 @@
       "progression": [],
       "tips": [
         "Pesquise @endermanoverhaul no JEI — algumas pérolas teleportam mobs ou trazem amigos até você!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Lq6ojcWv/bd2b1e2cc0a730dbefcb1604638e34b9bed21d85.png"
     },
     {
       "id": "friends_foes",
@@ -2487,7 +2555,8 @@
       "progression": [],
       "tips": [
         "O Rascal aparece em minas abaixo de Y=0: ache-o 3 vezes brincando de esconde-esconde para ganhar itens encantados!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FBOCJKD49%2F0d5db692d86ca2f99935ebc01123d4c55a714122_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "GatewaysToEternity-1.21.1-5.1.0.jar",
@@ -2517,7 +2586,8 @@
         "NUNCA abra um portal de Creeper ou Ghast dentro da sua casa! Faça uma arena cercada perto da base só para Gateways."
       ],
       "is_library": false,
-      "id": "gateways_to_eternity"
+      "id": "gateways_to_eternity",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8OIeAukW%2Fe6ce0c94a3626c40ac1e7966f186d44ef304b593_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "golem_overhaul",
@@ -2537,7 +2607,8 @@
       "progression": [],
       "tips": [
         "Pesquise @golemoverhaul no JEI para ver os formatos de invocação de cada Golem!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FqEYs2G9A%2F1605d7017252f228883a4011763b9e30f57176cf_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ice_fire_community_delight",
@@ -2557,7 +2628,8 @@
       "progression": [],
       "tips": [
         "Use a Cooking Pot do Farmer's Delight com carnes de dragão para fazer comidas muito fortes para raids!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/o7TPcHgR/030643ab77ce1c1f661f1559e83462f40fd42bd0.png"
     },
     {
       "id": "ice_fire_create",
@@ -2577,7 +2649,8 @@
       "progression": [],
       "tips": [
         "Veja as novas receitas apertando U em Dragon Scales ou Dragon Bones no JEI."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHuZZUARA%2Faaee50d3e256c25245407c9129b9c5e012048d22_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "l_ender_s_delight",
@@ -2597,7 +2670,8 @@
       "progression": [],
       "tips": [
         "Pesquise @lendersdelight no JEI para ver os pratos com melhores buffs antes de enfrentar Ignis ou Leviathan!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/a48R8AGk/995821dbc453458e83fe9dc7dfcd962cc9073701.png"
     },
     {
       "jar": "legendary_monsters-2.2.4 MC 1.21.1.jar",
@@ -2627,7 +2701,8 @@
         "Muitos monstros lendários têm ataques carregados bem telegrafados — use o rolamento (Combat Roll) na hora certa!"
       ],
       "is_library": false,
-      "id": "legendary_monsters"
+      "id": "legendary_monsters",
+      "icon_url": "https://cdn.modrinth.com/data/9d9Bkqva/4dfd4a6931d719569104c5d4cdafb7238e272cf2.png"
     },
     {
       "jar": "Luminous Beasts V1.2.8 - NeoForge 1.21.1.jar",
@@ -2656,7 +2731,8 @@
         "Combine a exploração das feras com a Nature's Compass para achar o bioma exato de cada uma."
       ],
       "is_library": false,
-      "id": "luminous_beasts"
+      "id": "luminous_beasts",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfGCP5k6m%2F64cd7802ec77c425c6af4a771fbcb775436ba200_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "Luminous Monsters V1.3.1 - NeoForge 1.21.1.jar",
@@ -2684,7 +2760,8 @@
         "Preste atenção em cavernas fundas: alguns mobs mineradores usam explosivos ou golpes mais fortes."
       ],
       "is_library": false,
-      "id": "luminous_monsters"
+      "id": "luminous_monsters",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FTzC3nDsQ%2F12ae6ba72e9fdb79203da4c0e9041a71881ce215_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "mobs_of_mythology-neoforge-1.21.1-3.1.0.jar",
@@ -2713,7 +2790,8 @@
         "Kobolds adoram ouro e itens brilhantes — ótimo complemento de exploração!"
       ],
       "is_library": false,
-      "id": "mobs_of_mythology"
+      "id": "mobs_of_mythology",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FavrKhvsK%2Ff357b52d26272fba2ec3211a66a98c6063e1de8f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "mowzie_s_cataclysm",
@@ -2733,7 +2811,8 @@
       "progression": [],
       "tips": [
         "Explore ambos os mods juntos para montar builds híbridas!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F7UsJsd1y%2F44117b894f31b952bae0217354de6f641db99ce6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "realm_rpg_fallen_adventurers",
@@ -2753,7 +2832,8 @@
       "progression": [],
       "tips": [
         "Sempre vale dar uma olhada nos esqueletos caídos dentro de cavernas!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/tu54PMAb/99b79d8810d39a1041414e3b70675b3263fe189b.gif"
     },
     {
       "id": "simply_cataclysm",
@@ -2773,7 +2853,8 @@
       "progression": [],
       "tips": [
         "Excelente opção de arma Endgame para quem curte o estilo de combate do Simply Swords!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/iAWmQpER/a29d5783e65ae16fcf96e6f02f3c3607bbebd3cb.png"
     },
     {
       "jar": "sons_of_sins-2.2.1d-neoforge-1.21.1.jar",
@@ -2803,7 +2884,8 @@
         "Sempre desconfie de estruturas estranhas com camas ou fogueiras no meio do nada à noite!"
       ],
       "is_library": false,
-      "id": "sons_of_sins"
+      "id": "sons_of_sins",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fl7YxzukZ%2F3d4af01a0dda3ef1c53b57444829321570207947_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "species",
@@ -2823,7 +2905,8 @@
       "progression": [],
       "tips": [
         "Encontre Limpets em cavernas profundas — alguns carregam diamantes nas costas!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fs5d4P01r%2F6845c1fea0747daac810056c330faf5580ac9205_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ae2_wireless_terminals",
@@ -2843,7 +2926,8 @@
       "progression": [],
       "tips": [
         "Combine seus terminais sem fio na bancada para ter um único dispositivo que faz tudo!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/pNabrMMw/97a54d0cf4b9ba62a4a099ce8c9dc3cd82c6e61f.png"
     },
     {
       "jar": "create_jetpack-forge-5.2.1.jar",
@@ -2872,7 +2956,8 @@
         "Confira as teclas de Engine e Hover no menu Controles para ativar/desativar sem gastar ar sem querer."
       ],
       "is_library": false,
-      "id": "create_jetpack"
+      "id": "create_jetpack",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FUbFnAd4l%2Fbb045c85270cd6a59ec939530fc77343cae2f526_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "create_dragons_plus",
@@ -2892,7 +2977,8 @@
       "progression": [],
       "tips": [
         "Segure W nos itens no JEI para abrir os tutoriais Ponder!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fdzb1a5WV%2Fb31b508ca740a1f8eadc18c753190f2605cb6651_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "create-enchantment-industry-2.4.2.jar",
@@ -2927,7 +3013,8 @@
         "Sempre segure W nos blocos para ver o tutorial animado em 3D (Ponder)!"
       ],
       "is_library": false,
-      "id": "create_enchantment_industry"
+      "id": "create_enchantment_industry",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FJWGBpFUP%2F9571cd419c5eee9f2017f0b6f7cf6e81c665723b_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "powergrid-mc1.21.1-0.6.2.jar",
@@ -2957,7 +3044,8 @@
         "Fique de olho na amperagem/voltagem para não derreter fios finos com carga alta demais!"
       ],
       "is_library": false,
-      "id": "create_power_grid"
+      "id": "create_power_grid",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FeWiBLJ9R%2F700288b560233276dd94ca5ac24cc98af79cab66_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "deepresonance-1.21-6.0.5.jar",
@@ -2987,7 +3075,8 @@
         "Cristais com baixa pureza geram radiação perigosa — use o Purifier com Filter Material até chegar perto de 100%!"
       ],
       "is_library": false,
-      "id": "deep_resonance"
+      "id": "deep_resonance",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FgzruRGfo%2F46d6fb841be24e1a7179bb4b15a247a8f3fb3258_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
@@ -3034,7 +3123,8 @@
         "Use fios LV/MV/HV com conectores e relays — cuidado para não encostar em fios HV desencapados (dão choque!)."
       ],
       "is_library": false,
-      "id": "immersive_engineering"
+      "id": "immersive_engineering",
+      "icon_url": "https://cdn.modrinth.com/data/tIm2nV03/icon.png"
     },
     {
       "jar": "integrateddynamics-1.21.1-neoforge-1.40.4.jar",
@@ -3074,7 +3164,8 @@
         "Você pode pular em cima do Squeezer mecânico ou automatizá-lo depois com o Mechanical Squeezer elétrico!"
       ],
       "is_library": false,
-      "id": "integrated_dynamics_terminals_tunnels"
+      "id": "integrated_dynamics_terminals_tunnels",
+      "icon_url": "https://cdn.modrinth.com/data/yYzdQHJI/icon.png"
     },
     {
       "id": "integrated_terminals",
@@ -3094,7 +3185,8 @@
       "progression": [],
       "tips": [
         "Ótima alternativa rápida de armazenamento centralizado!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHmLJoQ1K%2F4fe47dd1ca062802a2100ef586bd86337786c1a6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "integrated_tunnels",
@@ -3114,7 +3206,8 @@
       "progression": [],
       "tips": [
         "Excelente para puxar energia de reatores grandes sem gargalo!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FEtqy1Omb%2Fe12f45ef60f20726d4a54c1caa5ea7d51388a349_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "modular-routers-13.2.7+mc1.21.1.jar",
@@ -3149,7 +3242,8 @@
         "Use o Camouflage Upgrade para disfarçar o Router como qualquer bloco da sua parede (madeira, pedra, areia)!"
       ],
       "is_library": false,
-      "id": "modular_routers"
+      "id": "modular_routers",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FEuTS81Z3%2F1ae3ead8a00ff37bbf7b2e7915b82fdbc62fd47f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "nuclear_radiation",
@@ -3169,7 +3263,8 @@
       "progression": [],
       "tips": [
         "Sempre tenha RadAway guardado na base antes de construir reatores nucleares!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FmSYf8LRC%2Fa2920d51b2bcc8f84f43c0115d1f1265f39123dd_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "NuclearCraft-1.21.1-1.3.18.jar",
@@ -3205,7 +3300,8 @@
         "REGRA DE OURO: Confira no Controller se o Calor Líquido (Net Heat) está NEGATIVO ou ZERO antes de ligar o reator — se subir demais, ele derrete e contamina o chunk de radiação!"
       ],
       "is_library": false,
-      "id": "nuclearcraft_neoteric"
+      "id": "nuclearcraft_neoteric",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FQvd8pl5G%2F1f49d895280ac6d606f215775e3844430f0f7f99_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "oritech_things",
@@ -3225,7 +3321,8 @@
       "progression": [],
       "tips": [
         "Pesquise @oritechthings no JEI para ver os novos módulos compatíveis."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FC7tBAibK%2F94eea3f01436d670bc7252259202d51603e7ec70_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "pneumaticcraft-repressurized-8.2.24+mc1.21.1.jar",
@@ -3266,7 +3363,8 @@
         "SEMPRE coloque um Security Upgrade ou Safety Tube Module nos seus tubos — pressão acima de 5 bar explode o tubo!"
       ],
       "is_library": false,
-      "id": "pneumaticcraft_repressurized"
+      "id": "pneumaticcraft_repressurized",
+      "icon_url": "https://cdn.modrinth.com/data/ncAcdgk7/898bdd5a5051145c2190d029c16f352e0c7b8347.png"
     },
     {
       "jar": "Replication-1.21.1-1.2.8.jar",
@@ -3301,7 +3399,8 @@
         "Quanto mais vezes você escaneia um item na Identification Chamber, até atingir 100%, ele libera para replicação!"
       ],
       "is_library": false,
-      "id": "replication"
+      "id": "replication",
+      "icon_url": "https://cdn.modrinth.com/data/BrYTsfWv/a7de483e3415968f786e23211948e97be92bdde1.gif"
     },
     {
       "jar": "smallships-neoforge-1.21.1-2.0.2.jar",
@@ -3335,7 +3434,8 @@
         "Clique com botão direito usando madeira e ferro no navio danificado para consertá-lo."
       ],
       "is_library": false,
-      "id": "small_ships"
+      "id": "small_ships",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FrGWEHQrP%2F0d0b63409a9dd155492b1cb452121b6b0bcb23bc_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "amplified_nether",
@@ -3355,7 +3455,8 @@
       "progression": [],
       "tips": [
         "Leve blocos de construção, poção de queda lenta ou Jetpack/Vassoura ao explorar o Nether!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FwXiGiyGX%2F6673676af05cb98985909f2378ff0f87ee951401_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "BaubleMounts-neoforge-1.21.1-4.1.0.jar",
@@ -3385,7 +3486,8 @@
         "Configure uma tecla confortável (como G ou B) em Opções → Controles para chamar sua montaria correndo."
       ],
       "is_library": false,
-      "id": "bauble_mounts"
+      "id": "bauble_mounts",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FYn6CkQZ8%2F13fe40e80430d5575d6b6c3bd46a7ba5cc1baaf5_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "betterarcheology-neoforge-1.21.1-1.3.9.jar",
@@ -3420,7 +3522,8 @@
         "Encantamento 'Tunneling' (da arqueologia) faz sua picareta quebrar 2 blocos de altura de uma vez!"
       ],
       "is_library": false,
-      "id": "better_archeology"
+      "id": "better_archeology",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FzCh7omyG%2F6e077f9529b6789aed7696655d8fd84758e1b54e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "darker_depths",
@@ -3440,7 +3543,8 @@
       "progression": [],
       "tips": [
         "Ótima fonte de blocos escuros e brilhantes diferentes para construções!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FwCbFXJKH%2Fbad95d27d6fb3434c684838d3ea81a4da3c9af44_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "dungeons_and_taverns",
@@ -3460,7 +3564,8 @@
       "progression": [],
       "tips": [
         "Sempre converse com o Bartender nas Tavernas — ele vende mapas para dungeons raras!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Ftpehi7ww%2F429ba22d212868940cdd82465df949ac51c9791e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "enhanced_celestials",
@@ -3480,7 +3585,8 @@
       "progression": [],
       "tips": [
         "Se aparecer aviso de Blood Moon ou Super Blood Moon no chat, proteja-se na base — os monstros nascem em dobro e mais fortes!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F2rL16t1O%2Fe2d4d70baba696b30bafc484b87afcddc8ecd554_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "icy_s_better_horses",
@@ -3500,7 +3606,8 @@
       "progression": [],
       "tips": [
         "Combine com BaubleMounts para guardar seu cavalo num amuleto e chamar a qualquer hora!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/XlUm5I57/2183d1d20b79b41253e1cb5dcd5c1e6eabc3e120.gif"
     },
     {
       "id": "lootr_ba_s_individuais",
@@ -3520,7 +3627,8 @@
       "progression": [],
       "tips": [
         "Não precisa quebrar os baús de dungeon — deixe eles lá pros seus amigos pegarem o tesouro deles também!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FEltpO5cN%2F3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "moog_s_end_structures",
@@ -3540,7 +3648,8 @@
       "progression": [],
       "tips": [
         "Use a Explorer's Compass no The End para achar as maiores estruturas!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/r4PuRGfV/d6eddee27d7863a8bae92c5d0a91a80b8e89f537.gif"
     },
     {
       "id": "moog_s_nether_structures",
@@ -3560,7 +3669,8 @@
       "progression": [],
       "tips": [
         "Leve resistência ao fogo e boas bolsas para carregar todo o loot!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/nGUXvjTa/c984888c9c8451cf0f2b6d8d3d16d4dfe07cf570.gif"
     },
     {
       "id": "moog_s_voyager_structures",
@@ -3580,7 +3690,8 @@
       "progression": [],
       "tips": [
         "Todos os baús usam Lootr — todos os amigos podem saquear o mesmo lugar!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/OQAgZMH1/33277345757fcfdae356bb1b58064de77b065722.gif"
     },
     {
       "jar": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
@@ -3609,7 +3720,8 @@
         "Funciona também no Nether, no End e nas dimensões de mods (Undergarden, Eternal Starlight)!"
       ],
       "is_library": false,
-      "id": "nature_s_compass"
+      "id": "nature_s_compass",
+      "icon_url": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png"
     },
     {
       "id": "nullscape",
@@ -3629,7 +3741,8 @@
       "progression": [],
       "tips": [
         "Combine com Unusual End e YUNG's Better End Island!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLPjGiSO4%2F30249e0548b8643b1559889eab585683cb397f3a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "regions_unexplored",
@@ -3649,7 +3762,8 @@
       "progression": [],
       "tips": [
         "Use a Nature's Compass para explorar qualquer um dos 70+ biomas novos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FTkikq67H%2Fe1e85f8a91f09154c2e822fd9a15e167c0230a31_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "stardew_fishing",
@@ -3669,7 +3783,8 @@
       "progression": [],
       "tips": [
         "Funciona integrado aos dezenas de peixes e varas do mod Tide!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FRw1Ylmn4%2F4080dd67d694899ec23d23bc1cfe8236ef8e752f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "tectonic",
@@ -3689,7 +3804,8 @@
       "progression": [],
       "tips": [
         "Suba no alto de uma montanha do Tectonic com shaders ligados — vista de tirar o fôlego!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FlWDHr9jE%2Fd8b3413f797479dcc0d8764756613e449a358a2e_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "the_bumblezone-7.20.5+1.21.1-neoforge.jar",
@@ -3730,7 +3846,8 @@
         "NUNCA pegue mel ou quebre favos perto das abelhas lá dentro sem a Essence of the Bees — todas vão te atacar ao mesmo tempo!"
       ],
       "is_library": false,
-      "id": "the_bumblezone"
+      "id": "the_bumblezone",
+      "icon_url": "https://cdn.modrinth.com/data/38tpSycf/df51606c81b979611259890f4a9bb68e4c45aeb9.png"
     },
     {
       "jar": "tide-neoforge-1.21.1-2.1.1.jar",
@@ -3765,7 +3882,8 @@
         "No minigame do Stardew Fishing, dê cliques curtos e suaves para manter o peixe dentro da barra verde!"
       ],
       "is_library": false,
-      "id": "tide_stardew_fishing"
+      "id": "tide_stardew_fishing",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fdie1AF7i%2F092d1c739b014b6e6480188addb762c30c63f20a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "towns_and_towers",
@@ -3785,7 +3903,8 @@
       "progression": [],
       "tips": [
         "Ótimos lugares para ativar Waystones e pegar aldeões com Easy Villagers!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FDjLobEOy%2Ff7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "unusualend-2.3.1b.jar",
@@ -3819,7 +3938,8 @@
         "Combine com Nullscape e YUNG's Better End Island — o End do servidor está cinematográfico!"
       ],
       "is_library": false,
-      "id": "unusual_end"
+      "id": "unusual_end",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FWKsNOKFh%2Fcfcd36dc00ac144237c2b65b0a8e985659592a3a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "vanilla_backport",
@@ -3839,7 +3959,8 @@
       "progression": [],
       "tips": [
         "Explore o bioma Pale Garden (Jardim Pálido) — cuidado com o Creaking à noite, ele só se mexe quando você NÃO está olhando!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F6xwxDTgf%2F9b2a6826b723d74570e293ab6b96dbe28f4fd993_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "waystones_teleport_pets_2",
@@ -3859,7 +3980,8 @@
       "progression": [],
       "tips": [
         "Se NÃO quiser que um pet vá junto (ex: numa dungeon perigosa), basta deixá-lo sentado!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FVaCl9OtG%2Fec44309104bda9d688956f3252dcac055a1f5eb4_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "when_dungeons_arise",
@@ -3879,7 +4001,8 @@
       "progression": [],
       "tips": [
         "Como temos o mod Lootr, cada amigo que entrar na dungeon recebe seu PRÓPRIO baú cheio de tesouros!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8DfbfASn%2F4240773f6aa5f8c69f44a5e2e0ff313f98ff3389_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "xaero_s_world_map",
@@ -3899,7 +4022,8 @@
       "progression": [],
       "tips": [
         "Aperte M para abrir o mapa e clique direito em qualquer lugar para criar Waypoints ou dar Claim em chunks!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FNcUtCpym%2F354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_desert_temples",
@@ -3919,7 +4043,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXNlO7sBv%2F32fc82949e922ad9281ac9a8fe965afc04261848_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_dungeons",
@@ -3939,7 +4064,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fo1C1Dkj5%2F9b54b2d932a5a5b6565c93814935c04902f3179b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_end_island",
@@ -3959,7 +4085,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F2BwBOmBQ%2F78c665ae3617a5b7e8902242b480d7f71ef04307_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_jungle_temples",
@@ -3979,7 +4106,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fz9Ve58Ih%2Fa142b7d112fe6812592de7db2d2badb1398100a7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_mineshafts",
@@ -3999,7 +4127,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHjmxVlSr%2F4e41ef8344db48b8368cd3d6f35844c8a619f446_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_nether_fortresses",
@@ -4019,7 +4148,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FZ2mXHnxP%2F3c88dd70c00b5e47addd9fdeba53a7c96076088d_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_ocean_monuments",
@@ -4039,7 +4169,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3dT9sgt4%2F05c04c64ab9e5bf523701fa7bc0ac54adec25337_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_strongholds",
@@ -4059,7 +4190,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FkidLKymU%2Fbfb3cac4ca4d7d891fbbcb34a1d61eaa1d6f3e9a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_better_witch_huts",
@@ -4079,7 +4211,8 @@
       "progression": [],
       "tips": [
         "Fique atento em Strongholds e Fortalezas: agora elas são labirintos enormes — leve tochas e Waystones!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Ft5FRdP87%2F20d3e930ec0a010723df61df091160104294e0b0_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_cave_biomes",
@@ -4099,7 +4232,8 @@
       "progression": [],
       "tips": [
         "Leve boas picaretas e tochas — as cavernas de gelo e areia têm loot escondido!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fcs7iGVq1%2Fe5ce74259dece306f7d25c55c59d6afcc3d473ea_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "adventurer_skills",
@@ -4119,7 +4253,8 @@
       "progression": [],
       "tips": [
         "Não esqueça de apertar K para gastar seus pontos de skill!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fk4xebv66%2Fa7f2a8e0a81dfb7835a9abc64b8505276cf6e23e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "berserker_rpg_series",
@@ -4139,7 +4274,8 @@
       "progression": [],
       "tips": [
         "Combine com joias de Rubi (Jewelry) e armadura Dark Metal para dano corpo a corpo absurdo!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8hqOZzxM%2F24ee2067fb65321dd26c1bc86ac1cf38c4d6d2b9_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "bountiful-neoforge-8.0.0-beta.2.jar",
@@ -4169,7 +4305,8 @@
         "Coloque um Bounty Board na área central da vila/base da galera para todo mundo ir farmando recompensas!"
       ],
       "is_library": false,
-      "id": "bountiful_quadro_de_miss_es"
+      "id": "bountiful_quadro_de_miss_es",
+      "icon_url": "https://cdn.modrinth.com/data/BpwWFOVM/icon.png"
     },
     {
       "id": "combat_roll",
@@ -4189,7 +4326,8 @@
       "progression": [],
       "tips": [
         "Encante sua capa ou peitoral com Acrobatics e Multi-Roll!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FwGKYL7st%2F0958df960eca663066fa1cd821e75ff9c44ab716_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "corpse-neoforge-1.21.1-1.1.22.jar",
@@ -4213,7 +4351,8 @@
         "Mesmo se você morrer na lava ou no fundo de uma dungeon, seu corpo fica lá esperando em segurança!"
       ],
       "is_library": false,
-      "id": "corpse_corpo_seguro"
+      "id": "corpse_corpo_seguro",
+      "icon_url": "https://cdn.modrinth.com/data/WrpuIfhw/032925a79197e9e23be2c6a07d994b17e3363912.png"
     },
     {
       "id": "elemental_wizards_rpg_series",
@@ -4233,7 +4372,8 @@
       "progression": [],
       "tips": [
         "As habilidades de Vento e Terra são ótimas para empurrar hordas e dar mobilidade aérea!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FPeZ4h4i0%2F4855d9a8568e003a065187127946e12e9968b3f5_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "forcemaster_rpg_series",
@@ -4253,7 +4393,8 @@
       "progression": [],
       "tips": [
         "Super divertido no Better Combat — combos de socos ultrarrápidos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FK3yHebFL%2F11ec8985032c8b274cd5c22c3a1a55d699870b56_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "jewelry-neoforge-2.5.1+1.21.1.jar",
@@ -4283,7 +4424,8 @@
         "Sempre preencha TODOS os seus slots de Curios (anéis, colar, cinto, amuleto) — faz uma diferença gigante contra bosses!"
       ],
       "is_library": false,
-      "id": "jewelry_rpg_series"
+      "id": "jewelry_rpg_series",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FsNJAIjUm%2F2eece212d22ebb4387f0b64df55d945e496d6e8c_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "dummmmmmy-1.21-2.1.2-neoforge.jar",
@@ -4312,7 +4454,8 @@
         "Agache + clique esquerdo para recolher o boneco rapidamente."
       ],
       "is_library": false,
-      "id": "mmmmmmmmmmmm_target_dummy"
+      "id": "mmmmmmmmmmmm_target_dummy",
+      "icon_url": "https://cdn.modrinth.com/data/Adega8YN/f5e7ffbd18426c584bd43b59770fb2965d420c9f.png"
     },
     {
       "id": "paladins_priests_rpg_series",
@@ -4332,7 +4475,8 @@
       "progression": [],
       "tips": [
         "Na raid do Ignis ou Leviathan, 1 amigo jogando de Paladino/Priest segurando cura em área faz o time ficar imortal!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FFxXkHaLe%2F0d64c2fad819691a42c9b6e436c4914c6ce4b413_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
@@ -4355,7 +4499,8 @@
         "Se você realmente morrer, o mod Corpse guarda TODOS os seus itens num corpo seguro que nunca some!"
       ],
       "is_library": false,
-      "id": "playerrevive"
+      "id": "playerrevive",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FABIMzABM%2F90095b71739ffdb88626df50c4a9ecc937488f6b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "punchy_better_combat_fix",
@@ -4375,7 +4520,8 @@
       "progression": [],
       "tips": [
         "Funciona 100% automático no cliente."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/8aoMKplv/a9171ec026d659ccad5c3dff6fdfc80259d63e09.gif"
     },
     {
       "id": "rogues_warriors_rpg_series",
@@ -4395,7 +4541,8 @@
       "progression": [],
       "tips": [
         "Combine adagas de Ladino com o Better Combat (uma em cada mão) para combos frenéticos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3MKqoGuP%2F5dc4e73e3a2fa08fdcba074961b28bd842847037_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "simply_more",
@@ -4415,7 +4562,8 @@
       "progression": [],
       "tips": [
         "Pesquise @simplymore no JEI para ver todos os novos formatos de armas craftáveis!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/zhpyD8Y0/ed6a0bba14f13cc7191805480134c24948aab4b7.gif"
     },
     {
       "id": "wizards_rpg_series",
@@ -4435,7 +4583,8 @@
       "progression": [],
       "tips": [
         "Use o Rune Crafting Altar para sempre ter estoque de Runas de Fogo, Gelo e Arcano!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FNkGaQMDA%2F06c5350c207bddffefdfea0b6fc80269d683bbd7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "3d_skin_layers",
@@ -4455,7 +4604,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente em todas as skins!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FzV5r3pPn%2Fff7010d4ec0275609866c8b0f603b25e25949c08_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "appleskin",
@@ -4475,7 +4625,8 @@
       "progression": [],
       "tips": [
         "Essencial para ver quais pratos do Farmer's Delight e Beachparty alimentam melhor!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png"
     },
     {
       "id": "better_advancements",
@@ -4495,7 +4646,8 @@
       "progression": [],
       "tips": [
         "Aperte L para ver todas as guias de progressão do servidor!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Q2OqKxDG/b1519a191e62135647f66394d526d179ab5b598d.png"
     },
     {
       "jar": "carryon-neoforge-1.21.1-2.2.8.jar",
@@ -4519,7 +4671,8 @@
         "Funciona super bem para mover baús cheios de um cômodo para o outro sem precisar esvaziar!"
       ],
       "is_library": false,
-      "id": "carry_on"
+      "id": "carry_on",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FjoEfVgkn%2Fd7750a532cd45c9020bf4d07f304191de6e98c19_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "chat_heads",
@@ -4539,7 +4692,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente no multiplayer."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png"
     },
     {
       "id": "clickthrough_plus",
@@ -4559,7 +4713,8 @@
       "progression": [],
       "tips": [
         "Deixa salas de baús organizadas super gostosas de usar!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfJi8nm80%2F5ea9aeeb89e08524310ae9e6b71f793e2ba63e0f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "clumps",
@@ -4579,7 +4734,8 @@
       "progression": [],
       "tips": [
         "Melhora muito o FPS em farms de XP e lutas contra hordas!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FWnxd13zP%2F6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "ConstructionSticks-1.21.1-1.5.1.jar",
@@ -4614,7 +4770,8 @@
         "Errou o clique? O mod tem comando de DESFAZER (Undo — confira a tecla em Controles) para recolher os blocos colocados!"
       ],
       "is_library": false,
-      "id": "construction_sticks_varinha_de_constru_o"
+      "id": "construction_sticks_varinha_de_constru_o",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FooyjDLZt%2Fb39b29217caaedb6364d4d0670dfdefe83fd73ff_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "controlling_searchables",
@@ -4634,7 +4791,8 @@
       "progression": [],
       "tips": [
         "Marque 'Mostrar Conflitos' em Opções → Controles se alguma tecla não estiver respondendo!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fxv94TkTM%2Fbdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "crafting_tweaks",
@@ -4654,7 +4812,8 @@
       "progression": [],
       "tips": [
         "Aperte o botão de Balancear quando espalhar itens desiguais na bancada!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FDMu0oBKf%2F32bc48587e2c1b0457698a9f4f9ecf3bbda6b42b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "curios_api",
@@ -4674,7 +4833,8 @@
       "progression": [],
       "tips": [
         "Sempre aproveite todos os slots de Curios: Mochila nas costas, Grimório no slot de livro, Anéis e Colares!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png"
     },
     {
       "id": "cutthrough",
@@ -4694,7 +4854,8 @@
       "progression": [],
       "tips": [
         "Salva muito durante combates noturnos em planícies e selvas!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FDk6su9JN%2F7d3394c6c15bf9bdfe04fd25b317e237feac6c55_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "double_doors",
@@ -4714,7 +4875,8 @@
       "progression": [],
       "tips": [
         "Funciona com todas as portas de madeira, ferro e de mods!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FJrvR9OHr%2Fbf25550d32342e00b8a8065a99f83f22e34b3d88_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "easy_anvils",
@@ -4734,7 +4896,8 @@
       "progression": [],
       "tips": [
         "Combine com a Royal Anvil do AnvilCraft para remover limites de XP!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FOZBR5JT5%2F6d18be3377180e9afe80da0551934b29bdd2bacb_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "enchantment_descriptions",
@@ -4754,7 +4917,8 @@
       "progression": [],
       "tips": [
         "Se a descrição não aparecer, segure a tecla Shift sobre o livro."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FUVtY3ZAC%2F1f857baf3d1f78e40343925176c084838c91a891_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "FallingTree-1.21.1-1.21.1.11.jar",
@@ -4777,7 +4941,8 @@
         "Dica: se a madeira fizer parte de uma casa com folhas encostadas, sempre segure Shift para não desmontar o telhado!"
       ],
       "is_library": false,
-      "id": "fallingtree_saplanting_leaves_be_gone"
+      "id": "fallingtree_saplanting_leaves_be_gone",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FFb4jn8m6%2F02610e2f41e1a4ea06b36ad5034be2b3d03b8f88_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "get_it_together_drops",
@@ -4797,7 +4962,8 @@
       "progression": [],
       "tips": [
         "Otimização automática de FPS no cliente e servidor."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FT0OUgf8P%2F0db08b635bd5ad7eea705f5e8640e8757fa5c556_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "immersive_hotbar",
@@ -4817,7 +4983,8 @@
       "progression": [],
       "tips": [
         "Visual puramente estético — 100% compatível com Cosmetic Armor."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FhsPB5xMD%2F49a1d507980ca08381ae2742db4d674d1e6238c9_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -4840,7 +5007,8 @@
         "Segure Shift olhando para baús ou máquinas para ver detalhes extras de itens e energia armazenados."
       ],
       "is_library": false,
-      "id": "jade_hud_de_inspe_o"
+      "id": "jade_hud_de_inspe_o",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FnvQzSEkH%2Fb04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "just_enough_professions_jep",
@@ -4860,7 +5028,8 @@
       "progression": [],
       "tips": [
         "Excelente para descobrir profissões exclusivas de mods como Joalheiro, Botânico, Mago, etc."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FkB56GtWA%2F2be012ae2466e6b9d454eaeb5ed2e00f1985cd63_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "leaves_be_gone",
@@ -4880,7 +5049,8 @@
       "progression": [],
       "tips": [
         "Combinação perfeita com FallingTree + Saplanting!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FAVq17PqV%2F72915db87281bf57b62cc4ec7dc9ea75865b2f5f_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "lightmanscurrency-1.21-2.3.0.6.jar",
@@ -4915,7 +5085,8 @@
         "Clique no ícone de cadeado/configuração dentro da sua loja para adicionar amigos como co-donos ou coletar o lucro."
       ],
       "is_library": false,
-      "id": "lightman_s_currency_economia_lojas"
+      "id": "lightman_s_currency_economia_lojas",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FwvMc8AJt%2Fd518c2b422bc1ac823deb7a423663fd069207f82_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "mouse_tweaks",
@@ -4935,7 +5106,8 @@
       "progression": [],
       "tips": [
         "Depois que você acostuma com a rodinha do mouse em baús, não vive mais sem!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FaC3cM3Vq%2F6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "nemo_s_inventory_sorting",
@@ -4955,7 +5127,8 @@
       "progression": [],
       "tips": [
         "Também funciona apertando o botão do meio do mouse (rodinha) sobre o inventário!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FJHgf35QL%2F003007cfbe48cb6ab67746e103dc6b07a6d4b96e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "polymorph",
@@ -4975,7 +5148,8 @@
       "progression": [],
       "tips": [
         "Nunca mais fique preso sem conseguir craftar algo por conflito de receita!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png"
     },
     {
       "id": "rightclickharvest",
@@ -4995,7 +5169,8 @@
       "progression": [],
       "tips": [
         "Use uma enxada de Ferro/Diamante para colher áreas 3x3 de uma vez!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FCnejf5xM%2Fb6e535989217836c2adc49b06f4b3c8f429afda3_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "saplanting",
@@ -5015,7 +5190,8 @@
       "progression": [],
       "tips": [
         "Funciona perfeitamente junto com FallingTree!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Vo4uFiz0/icon.png"
     },
     {
       "id": "shulker_box_tooltip",
@@ -5035,7 +5211,8 @@
       "progression": [],
       "tips": [
         "Economiza muito tempo organizando itens de exploração!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F2M01OLQq%2Fbb490716cf2590cf84100a495931c3d4743bce43_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "simply_tooltips",
@@ -5055,7 +5232,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F6avVoBVB%2Fc040fc973fff175c90ebc4382ee29d86fec98884_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "sophisticatedstorage-1.21.1-1.6.32.2295.jar",
@@ -5090,7 +5268,8 @@
         "A Packing Tape é maravilhosa quando você quer mudar sua sala de baús de lugar sem fazer 30 viagens!"
       ],
       "is_library": false,
-      "id": "sophisticated_storage"
+      "id": "sophisticated_storage",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FhMlaZH8f%2F8c041db5cf8062e7471d5e239836c8b807853def_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "toast_control",
@@ -5110,7 +5289,8 @@
       "progression": [],
       "tips": [
         "Silencia apenas o spam chato, mantendo conquistas importantes!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FCnOG2wlS%2F96e00b18b5a80990af46c4c02c9ea9a36e61a61b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "trade_cycling",
@@ -5130,7 +5310,8 @@
       "progression": [],
       "tips": [
         "Funciona também com aldeões dentro dos blocos do Easy Villagers!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/qpPoAL6m/91dcbfba1d821a7a9248ec8191359d842332cc97.png"
     },
     {
       "id": "trading_post",
@@ -5150,7 +5331,8 @@
       "progression": [],
       "tips": [
         "Pesquise 'trading post' no JEI — receita baratinha de madeira + esmeralda + bancada!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8pcjMDgj%2F7bed3fc0e6ad184eae72ab2d4352f0f23e933af4_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "trashslot",
@@ -5170,7 +5352,8 @@
       "progression": [],
       "tips": [
         "Mantenha o chão da base limpo e sem lag jogando sobras na TrashSlot!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/vRYk0bv7/f700e747710e4d485c79617fe993cc53887a3da6.png"
     },
     {
       "jar": "veinminer-neoforge-2.14.1+1.21.1.jar",
@@ -5199,7 +5382,8 @@
         "Funciona junto com FallingTree (que derruba árvores inteiras de uma vez) — farmar madeira e minérios é super rápido!"
       ],
       "is_library": false,
-      "id": "veinminer_encantamento"
+      "id": "veinminer_encantamento",
+      "icon_url": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png"
     },
     {
       "id": "veinminer_enchantment",
@@ -5219,7 +5403,8 @@
       "progression": [],
       "tips": [
         "Níveis mais altos de Vein Mining quebram ainda mais blocos conectados por vez!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png"
     },
     {
       "id": "visual_workbench",
@@ -5239,7 +5424,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente em todas as bancadas!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FkfqD1JRw%2Fe56a31e890d21c82cc454593e023df09f5ae3c36_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "let_s_do_bakery",
@@ -5259,7 +5445,8 @@
       "progression": [],
       "tips": [
         "Clique com a faca de pão nos bolos colocados na mesa para servir fatias aos amigos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FoNB5jhlA%2F4eb934470660a150704b1ba1f890a7c3af80ffb2_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "let_s_do_brewery",
@@ -5279,7 +5466,8 @@
       "progression": [],
       "tips": [
         "Cultive Hops (Lúpulo) e Barley (Cevada) para começar a produção!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fb7NV2plI%2F9abdc100008da40253a8fd79c592d4d040b33dbb_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "let_s_do_farm_charm",
@@ -5299,7 +5487,8 @@
       "progression": [],
       "tips": [
         "Excelente complemento de ingredientes para o Bakery, Brewery e Farmer's Delight!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHJetCzWo%2Fca627c2788fc8cc1bd0885b3dd5143e32a63470e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "let_s_do_furniture",
@@ -5319,7 +5508,8 @@
       "progression": [],
       "tips": [
         "Pesquise @furniture no JEI para ver toda a coleção de móveis!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F3JQDJrYW%2Fae962884c04cd5bd86adb441378862f1571341b4_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "letsdo-vinery-neoforge-1.5.7.jar",
@@ -5354,7 +5544,8 @@
         "Todos os pratos, garrafas e bolos da série [Let's Do] podem ser colocados como decoração nas mesas e balcões!"
       ],
       "is_library": false,
-      "id": "let_s_do_vinery_bakery_brewery_farm_charm"
+      "id": "let_s_do_vinery_bakery_brewery_farm_charm",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1DWmBJVA%2F7583d826ef8fd482db744585281f92a5f00e1f91_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "amendments",
@@ -5374,7 +5565,8 @@
       "progression": [],
       "tips": [
         "Tente colocar um tapete em cima de uma escada — ele se molda perfeitamente!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F6iTJugQR%2F46e156f1c798bfc3c18bd2a55567af1086674f02_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "another_furniture",
@@ -5394,7 +5586,8 @@
       "progression": [],
       "tips": [
         "Combine com Handcrafted e Beachparty para mobiliar as casas perto da praia!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FulloLmqG%2F6cdf97184b145e086291c27c0ef933c512e01f08_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "beautify-neoforge-1.21.1-2.0.2.jar",
@@ -5429,7 +5622,8 @@
         "Você pode clicar com tesoura nos vasos suspensos para mudar o estilo da planta!"
       ],
       "is_library": false,
-      "id": "beautify"
+      "id": "beautify",
+      "icon_url": "https://cdn.modrinth.com/data/9BPuv4vL/c13d3f6a8ea281ecea904e10daa7d4de7147c22c.png"
     },
     {
       "jar": "benched-1.2.2-neoforge-mc1.21.jar",
@@ -5458,7 +5652,8 @@
         "Coloque pratos do Display Delight ou drinks do Beachparty em cima da mesa de piquenique!"
       ],
       "is_library": false,
-      "id": "benched_mesas_de_piquenique_bancos"
+      "id": "benched_mesas_de_piquenique_bancos",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FWjRy3Hb2%2F0916b3ba5c344203b8eed30136c8675df037b2ad_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "chipped-neoforge-1.21.1-4.0.2.jar",
@@ -5493,7 +5688,8 @@
         "No FramedBlocks, clique com Glowstone Dust num bloco revestido para fazê-lo emitir luz invisível!"
       ],
       "is_library": false,
-      "id": "chipped_rechiseled_framedblocks"
+      "id": "chipped_rechiseled_framedblocks",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FBAscRYKm%2F4faa514b4824672a0877d026bcd5a94bc8aad985_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "comforts-neoforge-9.0.5+1.21.1.jar",
@@ -5527,7 +5723,8 @@
         "Na praia, pendure várias redes coloridas entre os coqueiros do Beachparty — visual 10/10!"
       ],
       "is_library": false,
-      "id": "comforts_sacos_de_dormir_redes"
+      "id": "comforts_sacos_de_dormir_redes",
+      "icon_url": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png"
     },
     {
       "jar": "cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
@@ -5550,7 +5747,8 @@
         "Você pode esconder só o capacete para mostrar o rosto da sua skin mantendo o resto da armadura visível!"
       ],
       "is_library": false,
-      "id": "cosmetic_armor_reworked"
+      "id": "cosmetic_armor_reworked",
+      "icon_url": "https://cdn.modrinth.com/data/6cpT8CUC/7a253e2bd3626c531cdac7585f7f247afe31220e.png"
     },
     {
       "id": "display_delight",
@@ -5570,7 +5768,8 @@
       "progression": [],
       "tips": [
         "Perfeito para decorar o Tiki Bar, restaurantes e mesas de piquenique na praia!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FyXepZhp8%2F6d0f9b7d32daa48550f8d658f5dc824657a293c3_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "fairylights-neoforge-1.21.1-1.3.1.jar",
@@ -5600,7 +5799,8 @@
         "Lâmpadas de papel amarelas/laranjas entre os coqueiros da praia deixam o lugar absurdo de bonito à noite!"
       ],
       "is_library": false,
-      "id": "fairy_lights"
+      "id": "fairy_lights",
+      "icon_url": "https://cdn.modrinth.com/data/wKhMANDF/e4aa6616ef0edd04f2a09dc61f164b300e85c1f8.png"
     },
     {
       "id": "framedblocks",
@@ -5620,7 +5820,8 @@
       "progression": [],
       "tips": [
         "Use a Framed Wrench para girar formatos e Glowstone Dust para fazer qualquer bloco brilhar!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/wbgfS34j/9e1c5293570d9822e51b99a385e25835f2ee6b1d.png"
     },
     {
       "id": "handcrafted",
@@ -5640,7 +5841,8 @@
       "progression": [],
       "tips": [
         "Use o Hammer do Handcrafted para mudar o estilo visual dos móveis já colocados!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png"
     },
     {
       "jar": "immersive_paintings-neoforge-1.21.1-0.8.3.jar",
@@ -5669,7 +5871,8 @@
         "Mantenha resoluções moderadas (ex: 512px–1024px) ao subir imagens novas para carregar instantaneamente pros amigos."
       ],
       "is_library": false,
-      "id": "immersive_paintings"
+      "id": "immersive_paintings",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F6txNkua3%2F8c7abdd0a185dace29d4c4a0476f2d8af29475a9_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_bridges",
@@ -5689,7 +5892,8 @@
       "progression": [],
       "tips": [
         "Use Rope Bridges (pontes de corda) no mar para criar decks tropicais incríveis!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FGURcjz8O%2F5cd0895fdcde03f1d970ef910dd9287fb881bdc6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_doors",
@@ -5709,7 +5913,8 @@
       "progression": [],
       "tips": [
         "Totalmente compatível com o mod Double Doors!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FkNxa8z3e%2Fced8fa00264400cbe06d622b92a6d1106cedc65d_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_fences_and_walls",
@@ -5729,7 +5934,8 @@
       "progression": [],
       "tips": [
         "Experimente as cercas de bambu e cercas vivas na área praiana!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FGmwLse2I%2Febe4d2375e0a402e5587665ba9da5eb50f37422a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_lights_and_lamps",
@@ -5749,7 +5955,8 @@
       "progression": [],
       "tips": [
         "Clique direito em abajures e postes para acender/apagar!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fw4an97C2%2F23b3786d03ab6ed8b8df056d1123f20129175b6b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_paths_and_pavings",
@@ -5769,7 +5976,8 @@
       "progression": [],
       "tips": [
         "Baratos de craftar usando pedras e madeiras comuns!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FVRLhWB91%2F4564a530eaf62d3704796e407f700dc1f1fc22f8_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_roofs",
@@ -5789,7 +5997,8 @@
       "progression": [],
       "tips": [
         "Os cantos externos e internos se encaixam automaticamente ao colocar!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FB8jaH3P1%2Fe6652e3ddfe1cc21188c7bf354a4570292791864_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_stairs",
@@ -5809,7 +6018,8 @@
       "progression": [],
       "tips": [
         "Use as escadas loft/compactas em cabanas e quiosques pequenos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FiP3wH1ha%2F7760df8839c395ee42099387cd9cb0fe34b2626e_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
@@ -5843,7 +6053,8 @@
         "Várias pontes e telhados se conectam automaticamente ao colocar lado a lado!"
       ],
       "is_library": false,
-      "id": "macaw_s_suite_m_veis_telhados_pontes_portas_jane"
+      "id": "macaw_s_suite_m_veis_telhados_pontes_portas_jane",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FdtWC90iB%2F2d2fdc39e9ab4c1cc56c6ce2785b6d60343bb86d_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_trapdoors",
@@ -5863,7 +6074,8 @@
       "progression": [],
       "tips": [
         "Alçapões estilo 'Tropical/Beach' combinam demais com o Beachparty!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fn2fvCDlM%2Fe764bf33a0a9d94fd33af84a63d8a47da7c85561_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "macaw_s_windows",
@@ -5883,7 +6095,8 @@
       "progression": [],
       "tips": [
         "Clique direito na janela para abrir para fora ou puxar a cortina!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FC7I0BCni%2F7eb5e7816f887154e69a4001bee5bcc143242b32_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "rechiseled",
@@ -5903,7 +6116,8 @@
       "progression": [],
       "tips": [
         "Muitas texturas do Rechiseled têm borda conectada automática (estilo OptiFine)!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FB0g2vT6l%2Fb3d1c0f2ed2ec55eed1d6cd59c3ceb8f23b6eba3_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "spice_of_life_onion",
@@ -5923,7 +6137,8 @@
       "progression": [],
       "tips": [
         "Crafte o Food Book para ver seu nível atual de diversidade e os próximos bônus!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FeHGYGKJz%2F062dfd177016cc6d990e2040bb7f345378a36783_96.webp&w=64&h=64&output=png"
     },
     {
       "jar": "supplementaries-1.21.1-4.1.9-neoforge.jar",
@@ -5963,7 +6178,8 @@
         "Agache + Clique Direito numa placa do Sign Post com uma Bússola para ela apontar automaticamente para a direção!"
       ],
       "is_library": false,
-      "id": "supplementaries_amendments"
+      "id": "supplementaries_amendments",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfFEIiSDQ%2Fe9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "iris_shaders",
@@ -5983,7 +6199,8 @@
       "progression": [],
       "tips": [
         "Atalho rápido dentro do jogo: aperte O (ou Vídeo → Pacotes de Shaders) para trocar/ativar shaders!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FYL57xq9U%2F18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "reese_s_sodium_options",
@@ -6003,7 +6220,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente no menu de Vídeo."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png"
     },
     {
       "id": "sodium",
@@ -6023,7 +6241,8 @@
       "progression": [],
       "tips": [
         "Aperte Esc → Opções → Configurações de Vídeo para ver o menu limpo do Sodium!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FAANobbMI%2F295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "sodium_extra",
@@ -6043,7 +6262,8 @@
       "progression": [],
       "tips": [
         "Ative 'Mostrar FPS' em Opções → Vídeo → Extras!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FPtjYWJkn%2F0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ace_s_spell_utils",
@@ -6063,7 +6283,8 @@
       "progression": [],
       "tips": [
         "Mod de suporte automático — não precisa craftar nada."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F7Jy4rK9m%2Fe00b20c59a80c51509bcd027966c91c686a97110_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "iron_s_lib",
@@ -6083,7 +6304,8 @@
       "progression": [],
       "tips": [
         "Mod de suporte automático."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F9nfaJPtX%2F0141eb545faba9513512f751fd48d426b407a8ea_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "spell_engine",
@@ -6103,7 +6325,8 @@
       "progression": [],
       "tips": [
         "Crafte a Spell Binding Table cercada de estantes para desbloquear as habilidades da sua classe!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/XvoWJaA2/9f3d222d82aebadd5325ae53a927463f1e20abd0.png"
     },
     {
       "id": "spell_power_attributes",
@@ -6123,7 +6346,8 @@
       "progression": [],
       "tips": [
         "Procure encantamentos como Spell Power, Sunfire e Soulfrost na mesa de encantamentos!"
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8ooWzSQP%2Ffb6ef3214dcfddc7d0062f5642e30eb45de6df32_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ice_fire_extra_compatibility",
@@ -6143,7 +6367,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fpfg3H4MO%2F7c3ff20039b3859335350f9d9fda581a5937c227_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ice_fire_better_combat",
@@ -6163,7 +6388,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente ao equipar qualquer arma do Ice and Fire!"
-      ]
+      ],
+      "icon_url": ""
     },
     {
       "id": "almost_unified",
@@ -6183,7 +6409,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente nos bastidores — evita inventário lotado de 5 tipos de aço diferente!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/sdaSaQEz/icon.png"
     },
     {
       "id": "almost_unified_ie_compat",
@@ -6203,7 +6430,8 @@
       "progression": [],
       "tips": [
         "Funciona automaticamente."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FhCyAnqqq%2F0fcd77b7960314562c7bddc60973c638d648dca7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ice_fire_immersive_engineering",
@@ -6223,7 +6451,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/lcVSP8hB/468acb32e061bcabb8637680d400c1736997656f.png"
     },
     {
       "id": "apothic_attributes",
@@ -6243,7 +6472,8 @@
       "progression": [],
       "tips": [
         "Super útil para comparar duas armaduras ou anéis na prática!"
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/DGaH8Rh0/00c30ef1f19abd6c9047efeaca489f6cc8b5ac6d.png"
     },
     {
       "id": "punchy_better_combat_fix_2",
@@ -6263,7 +6493,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FlMVNnVJw%2Fcb18766d7e8216819b400abd0eab3353ac1b6ca1_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "let_s_do_foundation",
@@ -6283,7 +6514,8 @@
       "progression": [],
       "tips": [
         "Atualizado para v1.1.5 na v4.0 Praia & Luau."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfUmGbGfK%2Fd9d32552f0535e62cd13ea9dc17a93c16531989b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "papyrus",
@@ -6303,7 +6535,8 @@
       "progression": [],
       "tips": [
         "Ativo automaticamente."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/LN9BxssP/6386281c292c1365e72b340427d4d4684a73a98e.png"
     },
     {
       "id": "architectury_api",
@@ -6323,7 +6556,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FlhGA9TYQ%2F05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "armor_model_api",
@@ -6343,7 +6577,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fonz2NN2n%2F7e1e6fabf1d2241be986d564d0cced008b028214_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "athena",
@@ -6363,7 +6598,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fb1ZV3DIJ%2F3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "azurelib",
@@ -6383,7 +6619,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F7zlUOZvb%2F8b2cb16452c1d3bb33574519a6f5cf4ce86f13a3_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "badoptimizations",
@@ -6403,7 +6640,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": ""
     },
     {
       "id": "balm",
@@ -6423,7 +6661,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FMBAkmtvl%2F285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "blueprint",
@@ -6443,7 +6682,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FVsM5EDoI%2F4b63af9de8986dabc0bbbb11b82a09709280a795_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "bookshelf",
@@ -6463,7 +6703,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/uy4Cnpcm/002e73d916fb63c9c85e212ac47fde4ef9c4a65f.png"
     },
     {
       "id": "bundle_api",
@@ -6483,7 +6724,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fn8QN6Z1a%2F2a66ccc6b5b3e58c1484a411660b81590f356980_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "cerbon_s_api",
@@ -6503,7 +6745,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FGkIc6rRo%2Fb385e9c24d6bf4bf5d5f84e8748b33afcf9112ad_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "chunky",
@@ -6523,7 +6766,8 @@
       "progression": [],
       "tips": [
         "Usado apenas por administradores no console do servidor."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FfALzjamp%2Fe1954413665e57b7bae1feef44eda530270c7d47_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "cloth_config_api",
@@ -6543,7 +6787,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F9s6osm5g%2Fed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "collective",
@@ -6563,7 +6808,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fe0M1UDsY%2Ff5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "common_capabilities",
@@ -6583,7 +6829,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/oFXrCkDI/icon.png"
     },
     {
       "id": "common_storage_lib",
@@ -6603,7 +6850,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FRgLrNK7l%2F2eeaaf5e6e58ff4fae1134c84e96390fbe07f8bb_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "corgilib",
@@ -6623,7 +6871,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FziOp6EO8%2F46be0599bd15d6eff8c6da814b28700dc53a3eb7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "creativecore",
@@ -6643,7 +6892,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FOsZiaDHq%2F4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "cristel_lib",
@@ -6663,7 +6913,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fcl223EMc%2F22b1072af55724911840b93a30cf8d3b3fc514bf_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "cyclops_core",
@@ -6683,7 +6934,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Z9DM0LJ4/icon.png"
     },
     {
       "id": "data_anchor",
@@ -6703,7 +6955,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/z2XEADmE/5dc6ca415537540bbe4f75e324aebb4e327148bc.png"
     },
     {
       "id": "dynamic_fps",
@@ -6723,7 +6976,8 @@
       "progression": [],
       "tips": [
         "100% automático."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLQ3K71Q1%2F5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "entity_culling",
@@ -6743,7 +6997,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FNNAgCjsB%2F7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ferritecore",
@@ -6763,7 +7018,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FuXXizFIs%2F222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "fragmentum",
@@ -6783,7 +7039,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F49C5QgTK%2Ff434c2e5058fa28cf87aeec43e6680a6ca48178e_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "fusion_connected_textures",
@@ -6803,7 +7060,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fp19vrgc2%2F8a9940a468bb536f7402b389d583e7f070ee14fb_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "fzzy_config",
@@ -6823,7 +7081,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png"
     },
     {
       "id": "gazebo",
@@ -6843,7 +7102,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXIpMGI6r%2F4194614b15b1c9286bd7e2e3f41110a2e790da5d_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "geckolib",
@@ -6863,7 +7123,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F8BmcQJ2H%2F012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "guideme",
@@ -6883,7 +7144,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/Ck4E7v7R/04e8cbe7daff69feb20bf114074475001d9c7be5.png"
     },
     {
       "id": "immediatelyfast",
@@ -6903,7 +7165,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F5ZwdcRci%2Fe57b6b451425692ac17ad322d5e14bea686a383a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "jamlib",
@@ -6923,7 +7186,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FIYY9Siz8%2F7585f4d35b18467c2d0d9c496e3b7cd4919c413a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "jupiter",
@@ -6943,7 +7207,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FXbiLGMMU%2F7a9776269d0f18e27513feb2f6e0d8a2c1e113f8_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "kambrik",
@@ -6963,7 +7228,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FzfbCkvdZ%2F2c6e9ff83cd11be8a27ed42158efc799c27bb778_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "knight_lib",
@@ -6983,7 +7249,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FhAnl9nbm%2F164599891b23b6cbdd241ed630e8a4b4d3400d63_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "kotlin_for_forge",
@@ -7003,7 +7270,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FordsPcFz%2F064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "kotlinlangforge",
@@ -7023,7 +7291,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1vrSzlao%2F5847e671ea46262af0174a2380ef87ad171e3cd8_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "lionfish_api",
@@ -7043,7 +7312,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/FoVacERa/7b51d905c1cb378b9fa99327107b9d518effe54e.png"
     },
     {
       "id": "lithium",
@@ -7063,7 +7333,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FgvQqBUqZ%2Fbcc8686c13af0143adf4285d741256af824f70b7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "lithostitched",
@@ -7083,7 +7354,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/XaDC71GB/bc3425bcb318176adc7da99b6eec48787eed98d3.png"
     },
     {
       "id": "lodestone",
@@ -7103,7 +7375,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FbN3xUWdo%2F30bc21dd6229186e231fd3b28d64619912354ccf_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "mcjtylib",
@@ -7123,7 +7396,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1Zu0uTEE%2F6d6534219f9e62a7e0f6b10ea5351067fcd4ae6c_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "mezz_config",
@@ -7143,7 +7417,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F7tEfOcA7%2Fafd8afef2372805ff11f89425284129eebf87a1c_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "modernfix",
@@ -7163,7 +7438,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FnmDcB62a%2F2af94de5e08ae54567ee86b968fc7ce076d9fee5_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "modonomicon",
@@ -7183,7 +7459,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/692GClaE/2ff28ac59b51945e62f2680166dc8322f112be2c.png"
     },
     {
       "id": "moog_s_structure_lib",
@@ -7203,7 +7480,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/1oUDhxuy/edb1c17063f481da9bfdb5f584ee0e92073bb782.gif"
     },
     {
       "id": "moonlight_lib",
@@ -7223,7 +7501,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/twkfQtEc/icon.png"
     },
     {
       "id": "more_culling",
@@ -7243,7 +7522,8 @@
       "progression": [],
       "tips": [
         "100% automático nos bastidores."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F51shyZVL%2Fc51b07193b56e952269ef50101d12aecba2b4747_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "more_rpg_library",
@@ -7263,7 +7543,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FWkc3lwHo%2F9f1378cb7da3aa61082a91ac43218519e4c0dbc0_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "nuit",
@@ -7283,7 +7564,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FYBz7DOs8%2Fa3f83fe38d8de6243891693840c6b1b064757bfe_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "patchouli",
@@ -7303,7 +7585,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FnU0bVIaL%2Fc271809dda89c9e7a39f19d91f7cf6fba3ede585_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "placebo",
@@ -7323,7 +7606,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FtCkE8p2N%2Ff5a71de378c2cc940efaa812da151c480cfdbbb6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "platform",
@@ -7343,7 +7627,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fi6fiqm5y%2F845fd627768b2d473416066a024c2c86bb3d9942_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "player_animation_lib",
@@ -7363,7 +7648,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": ""
     },
     {
       "id": "player_animation_lib_neoforge",
@@ -7383,7 +7669,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fha1mEyJS%2Fc1fae260a9377cfb05692f01135b6ca2b7b682c7_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "prickle",
@@ -7403,7 +7690,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png"
     },
     {
       "id": "pufferfish_s_attributes",
@@ -7423,7 +7711,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/FCFcFw09/f25e0000aca9f043997af84f44d33099f7c6b8ef.png"
     },
     {
       "id": "pufferfish_s_unofficial_additions",
@@ -7443,7 +7732,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FIAao6ECB%2Fdba9c97018b06fd612d3cdb3505f253d7e9b7dea_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "puzzles_lib",
@@ -7463,7 +7753,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FQAGBst4M%2Fc78216c61f65b6ce82593e4e92e9c358402bb524_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "ranged_weapon_api",
@@ -7483,7 +7774,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FAqaIIO6D%2Fcf4d822d2fa89e72d37eebcfb1113a6389a0abe6_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "resourceful_config",
@@ -7503,7 +7795,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FM1953qlQ%2Fcadcab644905f7e9ee92220d29f5c27113eb167b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "resourceful_lib",
@@ -7523,7 +7816,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FG1hIVOrD%2F52130f41d05162ce6d7d1832a47d3c238d102632_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "revelationary",
@@ -7543,7 +7837,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FeXrl5E3G%2Fb7afbb9c794401e0c90ad1997472847124054f07_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "rftools_base",
@@ -7563,7 +7858,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FhIO8IsD8%2Fe518cc1149cc140b280397f04bd6fdbc4c6e609f_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "searchables",
@@ -7583,7 +7879,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Ffuuu3xnx%2F206971d54b37b30a2e728b1c194f7f096963d05a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "shield_api",
@@ -7603,7 +7900,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2Fy9clIFY4%2F438bf2a19d553b14314b5384974e2e32f224c711_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "smartbrainlib",
@@ -7623,7 +7921,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FPuyPazRT%2Fa03ec1aee313af28b1b782668870c8ee058e9faf_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "sophisticated_core",
@@ -7643,7 +7942,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/nmoqTijg/83f980596761b59f5c3e4e4d2c90d031d9d69ff6.png"
     },
     {
       "id": "structure_pool_api",
@@ -7663,7 +7963,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FLrYZi08Q%2F90488ffba720db0ac727047e5e1ebc9213f53627_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "supermartijn642_s_config_lib",
@@ -7683,7 +7984,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/LN9BxssP/6386281c292c1365e72b340427d4d4684a73a98e.png"
     },
     {
       "id": "supermartijn642_s_core_lib",
@@ -7703,7 +8005,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FrOUBggPv%2Fe745e719d7fe2aa0335d819ca9c97defbf2e0bcb_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "terrablender",
@@ -7723,7 +8026,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://cdn.modrinth.com/data/kkmrDlKT/ffe690c604b123c63ee77a5baf76cf008cb73663.png"
     },
     {
       "id": "titanium",
@@ -7743,7 +8047,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1Ro7m06l%2F33bf708924b2e7952c308a902bf3e860f1151b9a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "uranus",
@@ -7763,7 +8068,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": ""
     },
     {
       "id": "valhelsia_core",
@@ -7783,7 +8089,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHsdNFinx%2Fd798680216c5921e6be6d01bcd681204dd7ff73b_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yetanotherconfiglib_yacl",
@@ -7803,7 +8110,8 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
-      ]
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2F1eAoo2KR%2F08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp&w=64&h=64&output=png"
     },
     {
       "id": "yung_s_api",
@@ -7823,6 +8131,254 @@
       "progression": [],
       "tips": [
         "Não remova este arquivo da pasta mods — outros mods do servidor dependem dele."
+      ],
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FUa7DFN59%2F0fab1c351bf00926a8e1c91dc64b7c88832c3e1f_96.webp&w=64&h=64&output=png"
+    }
+  ],
+  "roadmaps": [
+    {
+      "id": "primeira_hora",
+      "title": "Primeira Hora no Chaos Server",
+      "subtitle": "O guia perfeito para não ficar perdido nos primeiros 60 minutos no servidor.",
+      "badge": "INICIANTE",
+      "color": "#00E5B8",
+      "estimated_time": "Dia 1",
+      "steps": [
+        {
+          "title": "1. Configure Voz, Mapa e Teclas (2 min)",
+          "desc": "Aperte V para configurar seu fone/microfone no Voice Chat (mesmo se usar Discord, deixe conectado para ouvir a JBL e o Telão em 3D!). Aperte M para ver o Mapa-Múndi, B para marcar Waypoints e K para abrir sua Árvore de Habilidades.",
+          "related_mods": [
+            "voicechat",
+            "xaeros_minimap_world_map"
+          ]
+        },
+        {
+          "title": "2. Mochila + Comida Variada = Sobrevivência Fácil",
+          "desc": "Faça logo uma Backpack do Sophisticated Backpacks (equipe no slot Curios das costas e abra com B!). Lembre-se de experimentar comidas variadas (Farmer's Delight / Beachparty): o Spice of Life dá CORAÇÕES EXTRAS permanentes conforme você diversifica o cardápio!",
+          "related_mods": [
+            "sophisticated_backpacks",
+            "farmers_delight_display_delight_spice_of_life"
+          ]
+        },
+        {
+          "title": "3. Proteja sua Base contra Creepers (Claim)",
+          "desc": "Escolheu o lugar da casa? Aperte M (Mapa-Múndi), clique com o botão direito nos chunks da sua base e selecione 'Claim Chunk'! Isso protege sua construção contra explosões de Creeper e permite criar Party com os amigos.",
+          "related_mods": [
+            "open_parties_and_claims_protecao_de_terreno_grupo"
+          ]
+        },
+        {
+          "title": "4. Central de Baús Sem Energia + Waystone",
+          "desc": "Junte seus baús numa parede e encoste um Inventory Connector + Crafting Terminal do Tom's Simple Storage (busca todos os itens num só lugar!). Ative toda Waystone que achar e crafte sua Warp Stone para viajar rápido entre a base e a praia.",
+          "related_mods": [
+            "toms_simple_storage",
+            "waystones_teleport_pets"
+          ]
+        },
+        {
+          "title": "5. Aproveite Carcaças de Dragão e Aldeões Fáceis",
+          "desc": "Viu um esqueleto gigante de dragão no deserto ou na neve? Colete os Dragon Bones para forjar armas MUITO mais fortes que diamante logo cedo! E use Shift + Direito em aldeões (Easy Villagers) + botão de girar troca (Trade Cycling) para pegar Remendo (Mending) sem sofrimento!",
+          "related_mods": [
+            "ice_and_fire_community_edition",
+            "easy_villagers_trade_cycling_trading_post"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ordem_bosses",
+      "title": "Ordem dos Bosses até o Endgame",
+      "subtitle": "Escala de dificuldade recomendada para não tomar hit-kill e conquistar os itens mais fortes do jogo.",
+      "badge": "COMBATE & RAIDS",
+      "color": "#F97316",
+      "estimated_time": "Mid → Endgame",
+      "steps": [
+        {
+          "title": "Tier 1 — Mowzie's Mobs & Mini-Bosses de Bioma",
+          "desc": "Comece enfrentando o Ferrous Wroughtnaut (cavernas — bata NAS COSTAS dele quando o machado prender no chão!), o Frostmaw (neve) e as Feras do Luminous Beasts. O Machado do Wroughtnaut e o Cristal de Gelo são armas INDESTRUTÍVEIS excelentes pro começo!",
+          "related_mods": [
+            "mowzies_mobs",
+            "luminous_beasts"
+          ]
+        },
+        {
+          "title": "Tier 2 — Bosses of Mass Destruction & Dragões Tier 3",
+          "desc": "Enfrente a Void Blossom (cavernas), o Night Lich (torre nevada) e a Nether Gauntlet (Nether). Em paralelo, usando arco/magia + Dragon Bone, abata seu primeiro Dragão de superfície (Tier 3) para fazer Armadura de Escama de Dragão!",
+          "related_mods": [
+            "bosses_of_mass_destruction",
+            "ice_and_fire_community_edition"
+          ]
+        },
+        {
+          "title": "Tier 3 — Dimensões (Undergarden, Eternal Starlight & Otherside)",
+          "desc": "Explore o The Undergarden (Forgotten Guardian), a dimensão Eternal Starlight (Gatekeeper → Starlight Golem → Lunar Monstrosity) e abra o portal da Ancient City (Warden → The Otherside) para forjar a Warden Armor!",
+          "related_mods": [
+            "eternal_starlight",
+            "the_undergarden",
+            "deeper_and_darker"
+          ]
+        },
+        {
+          "title": "Tier 4 — Cavernas de Dragão Nível 4/5 & Dragonsteel",
+          "desc": "Com boa armadura e resistência a fogo/gelo/raio, derrote uma Dragão Fêmea subterrânea (Tier 4/5) para conseguir OVOS de dragão! Choque seu dragão, construa a Dragonforge 3x3x3 e forje DRAGONSTEEL (espada, arco e armadura brutais!).",
+          "related_mods": [
+            "ice_and_fire_community_edition",
+            "forbidden_arcanus"
+          ]
+        },
+        {
+          "title": "Tier 5 — Endgame Supremo: L_Ender's Cataclysm (Em Grupo!)",
+          "desc": "Crafte os Olhos localizadores do Cataclysm e chame a galera no Voice Chat (com 1 amigo de Paladino/Healer e PlayerRevive!): Monstrosity → Ancient Remnant → Ender Guardian → Harbinger → IGNIS (Ignitium!) → LEVIATHAN → MALEDICTUS (Cursium!) → SCYLLA. Aplique Eternal Stella do Forbidden & Arcanus nos seus equipamentos finais!",
+          "related_mods": [
+            "l_enders_cataclysm",
+            "cataclysm_spellbooks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guia_magia",
+      "title": "Guia Definitivo de Magia (Qual Escolher?)",
+      "subtitle": "Entenda a diferença entre os grandes mods mágicos do servidor e como ficar apelão.",
+      "badge": "MAGIA & ARCANO",
+      "color": "#A855F7",
+      "estimated_time": "Todos os níveis",
+      "steps": [
+        {
+          "title": "1. Iron's Spells 'n Spellbooks — Combate Rápido & Explosivo",
+          "desc": "O mais direto e divertido para combate! Crafte a Inscription Table + Scroll Forge + Alchemist Cauldron. Escolha 1 escola principal (Fogo, Raio, Gelo ou Sangue), faça a armadura dela e evolua na Árvore Dinâmica de Magia (tecla K) + upgrades de Dragonskin e Cataclysm Spellbooks!",
+          "related_mods": [
+            "irons_spellbooks",
+            "cataclysm_spellbooks"
+          ]
+        },
+        {
+          "title": "2. Occultism — Utilidade Absurda (Minérios 6x & Baú Dimensional)",
+          "desc": "Mesmo se você for guerreiro, FAÇA Occultism! Com o Dictionary of Spirits você invoca demônios que multiplicam seus minérios em até 6x (Marid Crusher!), mineram recursos raros infinitamente no Dimensional Mineshaft e dão acesso ao seu baú de QUALQUER dimensão!",
+          "related_mods": [
+            "occultism"
+          ]
+        },
+        {
+          "title": "3. Goety — Necromancia, Exército de Servos & Virar Lich",
+          "desc": "Quer mandar um exército de esqueletos, golems e guerreiros do Cataclysm lutarem por você? Faça o Black Book, carregue seu Soul Totem matando mobs, monte o Dark Altar e avance até o lendário ritual de se transformar em um Lich!",
+          "related_mods": [
+            "goety_the_dark_arts"
+          ]
+        },
+        {
+          "title": "4. Malum & Forbidden & Arcanus — Foices, Totens & Itens Indestrutíveis",
+          "desc": "No Malum, use a Foice para colher espíritos e montar Totens de Runewood que dão buffs grátis na base! No Forbidden & Arcanus, monte a Hephaestus Forge para criar a Eternal Stella (torna qualquer espada/picareta/armadura 100% INDESTRUTÍVEL!).",
+          "related_mods": [
+            "malum",
+            "forbidden_arcanus"
+          ]
+        },
+        {
+          "title": "5. Spectrum & EvilCraft — Segredos & Fortuna V Fácil",
+          "desc": "Quer desencantar itens raros de dungeons ou pegar Fortuna V cedo? Use o Purifier do EvilCraft! Quer uma jornada cheia de enigmas e cristais coloridos? Siga a aba do Spectrum nas conquistas (tecla L)!",
+          "related_mods": [
+            "spectrum",
+            "evilcraft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guia_praia",
+      "title": "Guia da Praia, JBL 3D & Telão Cinema",
+      "subtitle": "Tudo o que você precisa para montar o point de luau definitivo da galera na v4.0!",
+      "badge": "PRAIA & LUAU v4.0",
+      "color": "#FF3366",
+      "estimated_time": "Super Fácil",
+      "steps": [
+        {
+          "title": "1. Ative o Áudio 3D (Simple Voice Chat)",
+          "desc": "O som das JBLs e do Telão passa em 3D pelo Simple Voice Chat (porta UDP 10172 já configurada!). Aperte V no jogo, selecione seu fone e veja se o ícone do canto inferior esquerdo está conectado (sem o X vermelho).",
+          "related_mods": [
+            "voicechat",
+            "mineradio_studio_jbl_telao"
+          ]
+        },
+        {
+          "title": "2. Monte o Telão & Caixas JBL (@mineradio)",
+          "desc": "Coloque os blocos de tela lado a lado formando um telão (ex: 6x4) de frente para a areia ou espalhe caixas JBL nos quiosques. Clique direito, busque a música/vídeo ou cole o link do YouTube — toca em ~2 segundos sincronizado pra todos!",
+          "related_mods": [
+            "mineradio_studio_jbl_telao"
+          ]
+        },
+        {
+          "title": "3. Tiki Bar, Coqueiros, Drinks & Churrasco",
+          "desc": "Use @beachparty no JEI para montar o Tiki Bar, espreguiçadeiras, guarda-sóis, boias e plantar coqueiros (Palm Sapling). Combine com a Churrasqueira (Grill) e barracas do @camping e redes do @comforts penduradas entre os coqueiros!",
+          "related_mods": [
+            "lets_do_beachparty",
+            "lets_do_camping",
+            "comforts_sacos_de_dormir_redes"
+          ]
+        },
+        {
+          "title": "4. Iluminação Noturna de Cinema",
+          "desc": "Combine os varais de luzinhas penduradas do @fairylights entre os postes, as luminárias quentes do @nightlights na areia, vasos suspensos do @beautify e mesas de piquenique do @benched — com Shader ligado à noite fica surreal!",
+          "related_mods": [
+            "night_lights",
+            "fairy_lights",
+            "beautify"
+          ]
+        },
+        {
+          "title": "5. Roupas de Praia sem Perder Armadura + Fotos da Galera",
+          "desc": "Equipe óculos de sol, chapéu de palha e roupa de praia nos slots COSMÉTICOS (Cosmetic Armor) mantendo sua armadura forte por baixo! E leve a câmera do @exposure para fotografar o luau e pendurar as fotos no quiosque!",
+          "related_mods": [
+            "cosmetic_armor_reworked",
+            "exposure_camera_fotografica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumo_espaco",
+      "title": "Rumo ao Espaço: Lua, Marte & Vênus",
+      "subtitle": "Checklist obrigatório do Ad Astra para pousar com segurança e nunca ficar preso em outro planeta!",
+      "badge": "ESPAÇO & TECH",
+      "color": "#38BDF8",
+      "estimated_time": "Mid-Game",
+      "steps": [
+        {
+          "title": "1. Fábrica Inicial (Aço, Chapas & Energia)",
+          "desc": "Crafte o livro Astrodux (@ad_astra). Monte um gerador de energia (ou use energia do Create/Oritech/Immersive Engineering!), Compressor para fazer chapas de Aço/Ferro e a NASA Workbench para montar foguetes.",
+          "related_mods": [
+            "ad_astra_espaco_foguetes"
+          ]
+        },
+        {
+          "title": "2. Combustível (Fuel) & Oxigênio — NÃO PULE!",
+          "desc": "Encontre poços de Óleo (Oil) no oceano ou deserto e refine no Fuel Refinery em Fuel. Encha os 2 tanques de ar do seu Space Suit no Oxygen Loader — sem oxigênio no traje você morre sufocado na Lua em segundos!",
+          "related_mods": [
+            "ad_astra_espaco_foguetes"
+          ]
+        },
+        {
+          "title": "3. Checklist da Mochila Antes de Decolar",
+          "desc": "LEVE OBRIGATORIAMENTE: (1) Traje Espacial cheio de O2, (2) 1 Launch Pad extra + 3 baldes de Fuel para conseguir voltar, (3) 1 WAYSTONE para conectar a base lunar à Terra pra sempre, (4) Comida e boas picaretas!",
+          "related_mods": [
+            "ad_astra_espaco_foguetes",
+            "waystones_teleport_pets"
+          ]
+        },
+        {
+          "title": "4. Decolagem & Pouso Seguro (Segure ESPAÇO!)",
+          "desc": "Monte a Launch Pad 3x3, coloque o Foguete Tier 1 em cima, abasteça com Fuel (Shift+Direito) e aperte ESPAÇO! Quando selecionar a Lua e começar a cair na cápsula, SEGURE ESPAÇO para ligar os retrofoguetes e pousar devagar!",
+          "related_mods": [
+            "ad_astra_espaco_foguetes"
+          ]
+        },
+        {
+          "title": "5. Escalada Interplanetária (Desh → Ostrum → Calorite)",
+          "desc": "Na Lua minere Desh (Foguete Tier 2) → em Marte minere Ostrum (Foguete Tier 3 + Traje Espacial de Netherita) → em Vênus/Mercúrio minere Calorite para forjar o JET SUIT (armadura espacial com Jetpack integrado!) e o Foguete Tier 4 para Glacio!",
+          "related_mods": [
+            "ad_astra_espaco_foguetes"
+          ]
+        }
       ]
     }
   ]

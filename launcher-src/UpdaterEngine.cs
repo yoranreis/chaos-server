@@ -16,7 +16,7 @@ namespace ChaosLauncher
 {
     public class UpdaterEngine
     {
-        public const string LAUNCHER_VERSION = "2.0.0";
+        public const string LAUNCHER_VERSION = "3.0.0";
         private const string API_MANIFEST_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/manifest.json";
         private const string RAW_MANIFEST_URL = "https://raw.githubusercontent.com/yoranreis/chaos-server/main/manifest.json";
         private const string API_WIKI_URL = "https://api.github.com/repos/yoranreis/chaos-server/contents/wiki.json";
@@ -560,6 +560,107 @@ namespace ChaosLauncher
                 }
             }
             catch { }
+        }
+
+        public static bool IsNewerVersion(string remoteVersion, string currentVersion)
+        {
+            if (string.IsNullOrWhiteSpace(remoteVersion)) return false;
+            try
+            {
+                var r = new Version(remoteVersion.Trim().TrimStart('v', 'V'));
+                var c = new Version(currentVersion.Trim().TrimStart('v', 'V'));
+                return r > c;
+            }
+            catch { return false; }
+        }
+
+        public static string GetShaderpacksFolder(string modsPath)
+        {
+            try
+            {
+                string profDir = Path.GetDirectoryName(modsPath);
+                if (!string.IsNullOrEmpty(profDir))
+                    return Path.Combine(profDir, "shaderpacks");
+            }
+            catch { }
+            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), ".minecraft", "shaderpacks");
+        }
+
+        public static async Task DownloadShaderAsync(ShaderEntry shader, string modsPath, Action<double> onPct, CancellationToken ct)
+        {
+            string dir = GetShaderpacksFolder(modsPath);
+            Directory.CreateDirectory(dir);
+            string dest = Path.Combine(dir, shader.filename);
+            string tmp = dest + ".tmp";
+
+            using (var resp = await DownloadHttp.GetAsync(shader.url, HttpCompletionOption.ResponseHeadersRead, ct))
+            {
+                resp.EnsureSuccessStatusCode();
+                long total = resp.Content.Headers.ContentLength ?? Math.Max(1, shader.size);
+                long read = 0;
+                using (var src = await resp.Content.ReadAsStreamAsync())
+                using (var dst = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None, 65536, true))
+                {
+                    byte[] buf = new byte[65536];
+                    int r;
+                    while ((r = await src.ReadAsync(buf, 0, buf.Length, ct)) > 0)
+                    {
+                        await dst.WriteAsync(buf, 0, r, ct);
+                        read += r;
+                        onPct?.Invoke(Math.Min(100.0, (read * 100.0) / Math.Max(1, total)));
+                    }
+                }
+            }
+            if (File.Exists(dest)) File.Delete(dest);
+            File.Move(tmp, dest);
+        }
+
+        public static async Task ApplySelfUpdateAsync(string downloadUrl, Action<double> onPct, CancellationToken ct)
+        {
+            string currentExe = Process.GetCurrentProcess().MainModule.FileName;
+            string newExe = currentExe + ".new";
+            string batPath = Path.Combine(Path.GetTempPath(), "chaos_self_update_" + Guid.NewGuid().ToString("N").Substring(0, 8) + ".cmd");
+
+            using (var resp = await DownloadHttp.GetAsync(downloadUrl, HttpCompletionOption.ResponseHeadersRead, ct))
+            {
+                resp.EnsureSuccessStatusCode();
+                long total = resp.Content.Headers.ContentLength ?? (3 * 1024 * 1024);
+                long read = 0;
+                using (var src = await resp.Content.ReadAsStreamAsync())
+                using (var dst = new FileStream(newExe, FileMode.Create, FileAccess.Write, FileShare.None, 65536, true))
+                {
+                    byte[] buf = new byte[65536];
+                    int r;
+                    while ((r = await src.ReadAsync(buf, 0, buf.Length, ct)) > 0)
+                    {
+                        await dst.WriteAsync(buf, 0, r, ct);
+                        read += r;
+                        onPct?.Invoke(Math.Min(100.0, (read * 100.0) / Math.Max(1, total)));
+                    }
+                }
+            }
+
+            string script =
+                "@echo off\r\n" +
+                "timeout /t 1 /nobreak >nul\r\n" +
+                ":retry\r\n" +
+                $"move /y \"{newExe}\" \"{currentExe}\" >nul 2>&1\r\n" +
+                "if errorlevel 1 (\r\n" +
+                "  timeout /t 1 /nobreak >nul\r\n" +
+                "  goto retry\r\n" +
+                ")\r\n" +
+                $"start \"\" \"{currentExe}\"\r\n" +
+                "del \"%~f0\"\r\n";
+
+            File.WriteAllText(batPath, script, Encoding.Default);
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = "cmd.exe",
+                Arguments = $"/c \"{batPath}\"",
+                CreateNoWindow = true,
+                WindowStyle = ProcessWindowStyle.Hidden,
+                UseShellExecute = false
+            });
         }
 
         public static string FormatSize(long bytes)

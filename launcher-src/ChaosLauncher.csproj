@@ -9,10 +9,10 @@
     <AssemblyName>ChaosLauncher</AssemblyName>
     <RootNamespace>ChaosLauncher</RootNamespace>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
-    <Version>2.0.0</Version>
+    <Version>3.0.0</Version>
     <Product>Chaos Server Launcher</Product>
     <Company>Chaos Server</Company>
-    <Description>Launcher Oficial e Wiki Integrada do Chaos Server (NeoForge 1.21.1)</Description>
+    <Description>Launcher Oficial, Wiki PT-BR e Gerenciador de Shaders do Chaos Server (NeoForge 1.21.1)</Description>
   </PropertyGroup>
 
   <ItemGroup>
@@ -20,6 +20,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Web" />
     <Reference Include="System.Web.Extensions" />

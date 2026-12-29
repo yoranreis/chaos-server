@@ -71,6 +71,19 @@ namespace ChaosLauncher
                         var mOnline = Regex.Match(json, "\"online\"\\s*:\\s*(\\d+)");
                         if (mMax.Success) result.PlayersMax = int.Parse(mMax.Groups[1].Value);
                         if (mOnline.Success) result.PlayersOnline = int.Parse(mOnline.Groups[1].Value);
+
+                        // Extract online player names from players.sample
+                        var mSample = Regex.Match(json, "\"sample\"\\s*:\\s*\\[(.*?)\\]", RegexOptions.Singleline);
+                        if (mSample.Success)
+                        {
+                            var nameMatches = Regex.Matches(mSample.Groups[1].Value, "\"name\"\\s*:\\s*\"([^\"]+)\"");
+                            foreach (Match nm in nameMatches)
+                            {
+                                string pName = nm.Groups[1].Value.Trim();
+                                if (!string.IsNullOrEmpty(pName) && !pName.StartsWith("§") && !result.PlayerNames.Contains(pName))
+                                    result.PlayerNames.Add(pName);
+                            }
+                        }
                     }
                 }
             }

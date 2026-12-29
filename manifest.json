@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "launcher_min_version": "1.0.0",
+  "launcher_min_version": "3.0.0",
   "title": "Praia & Luau",
   "subtitle": "309 mods • Exploração, Magia, Dragões, Tecnologia e Praia com Telão 3D",
   "date": "29/12/2026",
@@ -2250,5 +2250,95 @@
       "size": 13006621,
       "source": "modrinth"
     }
-  ]
+  ],
+  "launcher_version": "3.0.0",
+  "launcher_download_url": "https://raw.githubusercontent.com/yoranreis/chaos-server/main/ChaosLauncher.exe",
+  "shaders": [
+    {
+      "id": "makeup-ultra-fast-shaders",
+      "name": "MakeUp — Ultra Fast",
+      "tier": "ULTRA LEVE",
+      "tier_color": "#22C55E",
+      "recommended_gpu": "Notebook / Vídeo Integrado / GTX 1050",
+      "desc": "O melhor shader para PCs mais modestos! Deixa água bonita, sombras suaves e iluminação quente quase sem derrubar o FPS.",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FizsIPI7a%2Fa08432baa86b8ffd58c08f4b3a001ef976ff764d_96.webp&w=96&h=96&output=png",
+      "version": "9.6c",
+      "filename": "MakeUp-UltraFast-9.6c.zip",
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/ymrhTBZ7/MakeUp-UltraFast-9.6c.zip",
+      "size": 407003,
+      "sha256": "",
+      "sha1": "57b04255bfc188959785c4404c95491aebb6d28d"
+    },
+    {
+      "id": "bsl-shaders",
+      "name": "BSL Shaders",
+      "tier": "EQUILIBRADO",
+      "tier_color": "#38BDF8",
+      "recommended_gpu": "GTX 1650 / RX 580+",
+      "desc": "Clássico super equilibrado com tons quentes, nuvens suaves, água cristalina e ótimo desempenho no multiplayer.",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FQ1vvjJYV%2F2a611a3cb434fb52fb81fa5dace13c5d8b67e55d_96.webp&w=96&h=96&output=png",
+      "version": "10.1.10",
+      "filename": "BSL_v10.1.10.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+      "size": 1137708,
+      "sha256": "",
+      "sha1": "c9e4e5a1b3be923201347335a8e3fbd152b4147e"
+    },
+    {
+      "id": "complementary-reimagined",
+      "name": "Complementary — Reimagined",
+      "tier": "RECOMENDADO",
+      "tier_color": "#00E5B8",
+      "recommended_gpu": "RTX 2060 / RX 6600+",
+      "desc": "O shader oficial favorito do servidor! Mantém a identidade linda do Minecraft com nuvens fofas, minérios brilhantes e iluminação perfeita.",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FHVnmMxH1%2F79cb7c8123bbc54945305b2ebad6b8881efdf5f8_96.webp&w=96&h=96&output=png",
+      "version": "r5.10.1",
+      "filename": "ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "size": 567666,
+      "sha256": "",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+    },
+    {
+      "id": "complementary-unbound",
+      "name": "Complementary — Unbound",
+      "tier": "REALISTA",
+      "tier_color": "#A855F7",
+      "recommended_gpu": "RTX 2060 Super / RTX 3060+",
+      "desc": "Mesma base estável do Reimagined, mas com água realista com reflexos, nuvens volumétricas e pôr do sol épico na praia!",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FR6NEzAwj%2Fc85ce4049aac76360d2cd24fd9a7003de01ef312_96.webp&w=96&h=96&output=png",
+      "version": "r5.10.1",
+      "filename": "ComplementaryUnbound_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "size": 567670,
+      "sha256": "",
+      "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
+    },
+    {
+      "id": "solas-shader",
+      "name": "Solas Shader",
+      "tier": "CINEMA / ULTRA",
+      "tier_color": "#F59E0B",
+      "recommended_gpu": "RTX 3060 Ti / RTX 4060+",
+      "desc": "Iluminação volumétrica surreal, céu estrelado mágico e luzes coloridas incríveis à noite perto das luminárias da praia e do Telão!",
+      "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FEpQFjzrQ%2Fe3efc6ba7a63f9e1cf473a794d0224a6daf243c7_96.webp&w=96&h=96&output=png",
+      "version": "3.10",
+      "filename": "Solas Shader V3.10.zip",
+      "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/wRYuBRyE/Solas%20Shader%20V3.10.zip",
+      "size": 1274622,
+      "sha256": "",
+      "sha1": "534929871c21c286619e15e3eecc5b6a8ebcd8ce"
+    }
+  ],
+  "community": {
+    "notice_enabled": true,
+    "notice_tag": "PRAIA v4.0",
+    "notice_text": "Novos mods de Praia & Luau no ar! Confira o guia na aba Wiki → Trilhas & Guias.",
+    "funding_enabled": true,
+    "funding_title": "Servidor EnxadaHost",
+    "funding_paid": 3,
+    "funding_total": 4,
+    "funding_price": "R$ 15/pessoa",
+    "funding_pix": "51992449606"
+  }
 }
