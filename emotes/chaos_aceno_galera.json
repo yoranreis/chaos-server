@@ -1,0 +1,78 @@
+{
+  "name": "E aí, Galera!",
+  "author": "Chaos Server",
+  "description": "Aceno animado com as duas mãos pra chamar a tropa!",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 6,
+    "beginTick": 0,
+    "endTick": 30,
+    "stopTick": 36,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 6,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": 0.08,
+          "roll": 0.1047
+        },
+        "head": {
+          "roll": -0.1047,
+          "pitch": -0.1047
+        },
+        "rightArm": {
+          "pitch": -2.8798,
+          "roll": 0.5585
+        },
+        "leftArm": {
+          "pitch": -2.8798,
+          "roll": -0.2094
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": 0.0,
+          "roll": -0.1047
+        },
+        "head": {
+          "roll": 0.1047,
+          "pitch": 0.0
+        },
+        "rightArm": {
+          "pitch": -2.8798,
+          "roll": 0.2094
+        },
+        "leftArm": {
+          "pitch": -2.8798,
+          "roll": -0.5585
+        }
+      },
+      {
+        "tick": 30,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": 0.08,
+          "roll": 0.1047
+        },
+        "head": {
+          "roll": -0.1047,
+          "pitch": -0.1047
+        },
+        "rightArm": {
+          "pitch": -2.8798,
+          "roll": 0.5585
+        },
+        "leftArm": {
+          "pitch": -2.8798,
+          "roll": -0.2094
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Saudação Chaos (GG)",
+  "author": "Chaos Server",
+  "description": "Continência respeitosa para os guerreiros do servidor.",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 56,
+    "stopTick": 64,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 10,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.0698
+        },
+        "head": {
+          "pitch": -0.0698
+        },
+        "rightArm": {
+          "pitch": -2.0595,
+          "yaw": 0.6632,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": 0.1745,
+          "roll": -0.1396
+        }
+      },
+      {
+        "tick": 42,
+        "easing": "LINEAR",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.0698
+        },
+        "head": {
+          "pitch": -0.0698
+        },
+        "rightArm": {
+          "pitch": -2.0595,
+          "yaw": 0.6632,
+          "roll": 0.3142
+        },
+        "leftArm": {
+          "pitch": 0.1745,
+          "roll": -0.1396
+        }
+      },
+      {
+        "tick": 56,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0
+        },
+        "head": {
+          "pitch": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}

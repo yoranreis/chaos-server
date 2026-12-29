@@ -1,0 +1,155 @@
+{
+  "name": "Vibe do Luau (Praia)",
+  "author": "Chaos Server",
+  "description": "Dança animada no ritmo da JBL e do Telão na praia!",
+  "emote": {
+    "isLoop": "true",
+    "returnTick": 8,
+    "beginTick": 0,
+    "endTick": 40,
+    "stopTick": 46,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 8,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": -0.06,
+          "roll": 0.1396,
+          "yaw": 0.1745
+        },
+        "head": {
+          "roll": -0.1396,
+          "pitch": 0.0873
+        },
+        "rightArm": {
+          "pitch": -2.3562,
+          "roll": 0.384
+        },
+        "leftArm": {
+          "pitch": -1.2217,
+          "roll": -0.3491
+        },
+        "rightLeg": {
+          "pitch": -0.2443
+        },
+        "leftLeg": {
+          "pitch": 0.1745
+        }
+      },
+      {
+        "tick": 16,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": 0.02,
+          "roll": 0.0,
+          "yaw": 0.0
+        },
+        "head": {
+          "roll": 0.0,
+          "pitch": -0.0698
+        },
+        "rightArm": {
+          "pitch": -1.7453,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -1.7453,
+          "roll": -0.2443
+        },
+        "rightLeg": {
+          "pitch": 0.0
+        },
+        "leftLeg": {
+          "pitch": 0.0
+        }
+      },
+      {
+        "tick": 24,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": -0.06,
+          "roll": -0.1396,
+          "yaw": -0.1745
+        },
+        "head": {
+          "roll": 0.1396,
+          "pitch": 0.0873
+        },
+        "rightArm": {
+          "pitch": -1.2217,
+          "roll": 0.3491
+        },
+        "leftArm": {
+          "pitch": -2.3562,
+          "roll": -0.384
+        },
+        "rightLeg": {
+          "pitch": 0.1745
+        },
+        "leftLeg": {
+          "pitch": -0.2443
+        }
+      },
+      {
+        "tick": 32,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": 0.02,
+          "roll": 0.0,
+          "yaw": 0.0
+        },
+        "head": {
+          "roll": 0.0,
+          "pitch": -0.0698
+        },
+        "rightArm": {
+          "pitch": -1.7453,
+          "roll": 0.2443
+        },
+        "leftArm": {
+          "pitch": -1.7453,
+          "roll": -0.2443
+        },
+        "rightLeg": {
+          "pitch": 0.0
+        },
+        "leftLeg": {
+          "pitch": 0.0
+        }
+      },
+      {
+        "tick": 40,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "torso": {
+          "y": -0.06,
+          "roll": 0.1396,
+          "yaw": 0.1745
+        },
+        "head": {
+          "roll": -0.1396,
+          "pitch": 0.0873
+        },
+        "rightArm": {
+          "pitch": -2.3562,
+          "roll": 0.384
+        },
+        "leftArm": {
+          "pitch": -1.2217,
+          "roll": -0.3491
+        },
+        "rightLeg": {
+          "pitch": -0.2443
+        },
+        "leftLeg": {
+          "pitch": 0.1745
+        }
+      }
+    ]
+  }
+}

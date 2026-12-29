@@ -1,0 +1,98 @@
+{
+  "name": "Brinde no Tiki Bar",
+  "author": "Chaos Server",
+  "description": "Erga o drink e brinde com a galera na praia!",
+  "emote": {
+    "isLoop": "false",
+    "returnTick": 0,
+    "beginTick": 0,
+    "endTick": 52,
+    "stopTick": 60,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 10,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": -0.0873,
+          "yaw": -0.1745
+        },
+        "head": {
+          "pitch": -0.1745,
+          "yaw": 0.1396
+        },
+        "rightArm": {
+          "pitch": -2.2689,
+          "roll": 0.2094,
+          "yaw": -0.2618
+        },
+        "leftArm": {
+          "pitch": -0.3491,
+          "roll": -0.2618
+        }
+      },
+      {
+        "tick": 18,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -2.7053,
+          "roll": 0.1047,
+          "yaw": -0.1745
+        },
+        "head": {
+          "pitch": -0.2618
+        }
+      },
+      {
+        "tick": 26,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -2.1817,
+          "roll": 0.2443,
+          "yaw": -0.3142
+        },
+        "head": {
+          "pitch": -0.1396
+        }
+      },
+      {
+        "tick": 36,
+        "easing": "EASEINOUTSINE",
+        "turn": 0,
+        "rightArm": {
+          "pitch": -2.618,
+          "roll": 0.1396,
+          "yaw": -0.2094
+        },
+        "head": {
+          "pitch": -0.2443
+        }
+      },
+      {
+        "tick": 52,
+        "easing": "EASEOUTQUAD",
+        "turn": 0,
+        "torso": {
+          "pitch": 0,
+          "yaw": 0
+        },
+        "head": {
+          "pitch": 0,
+          "yaw": 0
+        },
+        "rightArm": {
+          "pitch": 0,
+          "roll": 0,
+          "yaw": 0
+        },
+        "leftArm": {
+          "pitch": 0,
+          "roll": 0
+        }
+      }
+    ]
+  }
+}
