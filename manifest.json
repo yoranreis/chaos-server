@@ -22,7 +22,6 @@
   "remove": [
     "letsdo-foundation-neoforge-1.1.3.jar",
     "collective-1.21.1-9.8.jar",
-    "simplymore-*.jar",
     "baublechocobo-*.jar",
     "overgeared-*.jar",
     "SubtleEffects-*.jar",
