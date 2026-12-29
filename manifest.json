@@ -1,0 +1,162 @@
+{
+  "version": "4.0",
+  "title": "v4.0 - Praia & Luau",
+  "date": "2026-12-29",
+  "server_ip": "chaos.jogar.io",
+  "changelog": [
+    "=== v4.0 - PRAIA & LUAU (29/12/2026) ===",
+    "+ [Let's Do] Beachparty (espreguicadeiras, Tiki Bar, coqueteis, coqueiros, boias, pranchas)",
+    "+ [Let's Do] Camping (churrasqueira/grill, barracas, luau na areia)",
+    "+ Night Lights (luminarias de chao e luzes aconchegantes pro telao)",
+    "+ Beautify! (vasos suspensos, trelicas, persianas e detalhes de quiosque)",
+    "+ Benched + Papyrus (mesas de piquenique de todas as madeiras)",
+    "+ Pretty Beaches no servidor (evita agua bugada ao moldar a areia)",
+    "^ [Let's Do] Foundation atualizado 1.1.3 -> 1.1.5",
+    "* Removido C2ME do servidor (portas partidas e crash de teleporte resolvidos!)",
+    "* MineRadio Studio corrigido pro Telao + JBL 3D no servidor",
+    "",
+    "=== INCLUI TAMBEM TODA A v3.0 (QoL + Ad Astra) ===",
+    "+ Ad Astra, Tom's Simple Storage, Easy Villagers, Trade Cycling, Trading Post",
+    "+ Saplanting, Double Doors, CutThrough, ClickThrough+, Nemo's Sorting, JEP"
+  ],
+  "remove": [
+    "letsdo-foundation-neoforge-1.1.3.jar",
+    "collective-1.21.1-9.8.jar",
+    "simplymore-*.jar",
+    "baublechocobo-*.jar",
+    "overgeared-*.jar",
+    "SubtleEffects-*.jar",
+    "InventoryParticles-*.jar",
+    "shine-*.jar",
+    "c2me-*.jar",
+    "sable-*.jar"
+  ],
+  "mods": [
+    {
+      "filename": "letsdo-beachparty-neoforge-2.1.7.jar",
+      "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/U1NOTEFX/letsdo-beachparty-neoforge-2.1.7.jar",
+      "sha256": "8832077488168f09c66cde1487f021e29fc9bf3460ed90e0501539e79e4b41b1",
+      "size": 7843285
+    },
+    {
+      "filename": "letsdo-camping-neoforge-2.1.7.jar",
+      "url": "https://cdn.modrinth.com/data/uJXTNuf0/versions/E6IomKUw/letsdo-camping-neoforge-2.1.7.jar",
+      "sha256": "91bbfa9ab12be9fdc3fa3bb12fff7342677a5155a0f06584b509d2f54bae6837",
+      "size": 782742
+    },
+    {
+      "filename": "nightlights-neoforge-1.21.1-1.6.1.jar",
+      "url": "https://cdn.modrinth.com/data/rGzJrU0n/versions/CK8CPfr0/nightlights-neoforge-1.21.1-1.6.1.jar",
+      "sha256": "15023fad3589fc850f15a5fa34b0b9b35edaaafa950fbc520d40f1ed99f40948",
+      "size": 2873943
+    },
+    {
+      "filename": "beautify-neoforge-1.21.1-2.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/9BPuv4vL/versions/xVfv1ket/beautify-neoforge-1.21.1-2.0.2.jar",
+      "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
+      "size": 932199
+    },
+    {
+      "filename": "benched-1.2.2-neoforge-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/WjRy3Hb2/versions/6DOkq20I/benched-1.2.2-neoforge-mc1.21.jar",
+      "sha256": "73518ac2319f3db6cab7bf8b834e8ee7865255bf9cc613480a0919f68b7395c8",
+      "size": 4470832
+    },
+    {
+      "filename": "papyrus-1.1.0-neoforge-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/FPHrjOgD/papyrus-1.1.0-neoforge-mc1.21.jar",
+      "sha256": "9f523f7dbdee2e61eaf178bc1fe82a8e59eea2c5c674707592a30912dccd6bf4",
+      "size": 1187194
+    },
+    {
+      "filename": "letsdo-foundation-neoforge-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/309Wpcdo/letsdo-foundation-neoforge-1.1.5.jar",
+      "sha256": "168b40daca9237e2db5e8d26ae1b5064b105787b15efc97fe3674b9eb8fee7e9",
+      "size": 1442095
+    },
+    {
+      "filename": "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "url": "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "sha256": "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93",
+      "size": 86678
+    },
+    {
+      "filename": "TradingPost-v21.1.1-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/8pcjMDgj/versions/iAzPpBdI/TradingPost-v21.1.1-1.21.1-NeoForge.jar",
+      "sha256": "655e6d187ac592caeac02e37a0325d5d5cfeee48a043c4e4a9d0e02366afc1b6",
+      "size": 121731
+    },
+    {
+      "filename": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
+      "url": "https://cdn.modrinth.com/data/Kaov2qgi/versions/Z8Z2WZUm/easy-villagers-neoforge-1.21.1-1.1.49.jar",
+      "sha256": "430a4b534c27d2fbbdf6c40bc3b9887a89a59d1a8cad6301246afc66dc721715",
+      "size": 456636
+    },
+    {
+      "filename": "saplanting-1.21-neoforge-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/Vo4uFiz0/versions/4nzNnTDi/saplanting-1.21-neoforge-1.3.1.jar",
+      "sha256": "7329b2072ee58e7e3958d3a946af61651b1eaa80a1d22d55068d1b7f6057b6ef",
+      "size": 47712
+    },
+    {
+      "filename": "toms_storage-1.21-2.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar",
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
+      "size": 856803
+    },
+    {
+      "filename": "doubledoors-1.21.1-7.6.jar",
+      "url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/MozdqFHY/doubledoors-1.21.1-7.6.jar",
+      "sha256": "e53a25b9fe88d03415986ce050976ded71a3a08ec1e570a490d6a812c3ef8bc5",
+      "size": 70984
+    },
+    {
+      "filename": "collective-1.21.1-9.9.jar",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/c2IhornM/collective-1.21.1-9.9.jar",
+      "sha256": "b37098344422153a1d03bd1c0ab94258719bf5644d4b8ce9368c8952483911e6",
+      "size": 1808486
+    },
+    {
+      "filename": "CutThrough-v21.1.0-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/Dk6su9JN/versions/5P5tLHSh/CutThrough-v21.1.0-1.21.1-NeoForge.jar",
+      "sha256": "9b01eb578d8ba1e6fd463e7cc5fad33c484e5cef1ffd9ed77ef9c02424c40801",
+      "size": 51371
+    },
+    {
+      "filename": "clickthrough-plus-neoforge-3.5.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/fJi8nm80/versions/PvSEBLnn/clickthrough-plus-neoforge-3.5.0%2B1.21.1.jar",
+      "sha256": "5c0537499f5ec0caebc471dbe8fa2bda7b5d095b2f7fea3d95405fad9052d061",
+      "size": 245090
+    },
+    {
+      "filename": "nemos-inventory-sorting-NeoForge-1.21.1-1.8.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/JHgf35QL/versions/Foc0173y/nemos-inventory-sorting-NeoForge-1.21.1-1.8.2.1.jar",
+      "sha256": "88dffb8cf37dbfbcffd856cd3400b7d5aaa1551a0bbb0e7445f4cd41f2404778",
+      "size": 81559
+    },
+    {
+      "filename": "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/Avs9oGLn/JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+      "sha256": "b320b47f1791f56df9e1a05138f0e312e6e54541945ff15f2f1fd398cd1d4d9d",
+      "size": 24879
+    },
+    {
+      "filename": "adastra-1.21.1-1.16.26-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar",
+      "sha256": "b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856",
+      "size": 7301791
+    },
+    {
+      "filename": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "sha256": "921bd8d255a65b5e21a5c74aa661d1ea4ed034febcfbb5939da054ce08f9d109",
+      "size": 309860
+    },
+    {
+      "filename": "mineradio-neoforge-1.21.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/yoranreis/chaos-server/main/custom_mods/mineradio-neoforge-1.21.1-1.0.0.jar",
+      "sha256": "bf6f3fac33cc3104c4e56c2162fb6ce549129132214a673bfccf4e9248a376f8",
+      "size": 421369
+    }
+  ]
+}
