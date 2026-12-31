@@ -1,6 +1,6 @@
 {
   "version": "4.0",
-  "updated_at": "29/12/2026",
+  "updated_at": "31/12/2026",
   "total_mods": 308,
   "playable_guides": 220,
   "categories": [
@@ -147,45 +147,56 @@
       "icon_url": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.modrinth.com%2Fdata%2FuJXTNuf0%2F6207c45674a954c4736240d75b8ef252d4e59ab6_96.webp&w=64&h=64&output=png"
     },
     {
-      "jar": "mineradio-neoforge-1.21.1-1.0.0.jar",
-      "name": "MineRadio Studio (JBL & Telão)",
-      "tagline": "Caixas de som 3D e telões de cinema sincronizados com YouTube dentro do jogo.",
+      "jar": "mineradio-neoforge-1.21.1-2.0.0.jar",
+      "name": "MineRadio Studio v2.0 (Arena, DJ & Telão 3D)",
+      "tagline": "Telão 4 Lados UFC, Mesa de DJ com SFX, Luzes Reativas, TV Compacta, Rádios 24h e Áudio 3D.",
       "category": "praia",
       "difficulty": "Fácil",
       "featured": true,
       "jei": "@mineradio",
-      "summary": "Versão customizada exclusiva do Chaos Server! Permite montar telões gigantes na praia ou na base para assistir vídeos e clipes do YouTube com a galera, além de caixas de som JBL com áudio espacial 3D sincronizado via Voice Chat.",
+      "summary": "Edição exclusiva v2.0 do Chaos Server! Motor de áudio 3D estéreo rodando direto no cliente (zero cortes no servidor!), Telão Arena 4 Lados estilo UFC com letreiro LED, Mesa de DJ com equalizador e 6 efeitos sonoros, Refletores/Globo de Luz que pulsam no ritmo da batida, TV Compacta, Home Theater sem bugs e 8 Rádios Online 24h.",
       "getting_started": [
-        "Procure por @mineradio no JEI para craftar a Caixa de Som (JBL), Jukebox ou os blocos de Telão (Screen).",
-        "Para o Telão, monte uma parede retangular com os blocos de tela (ex: 5x3 ou 7x4) voltada para a área da praia.",
-        "Clique com o botão direito na JBL ou no Telão para abrir o menu do MineRadio Studio.",
-        "Digite o nome da música/vídeo na barra de busca (ou cole o link direto do YouTube) e clique em Tocar."
+        "Pesquise @mineradio no JEI para craftar Telão Cinema, Telão Arena 4 Lados, TV Compacta, Mesa de DJ, Refletores, Globo de Luz e Controle Remoto.",
+        "Telão Arena 4 Lados (Jumbotron): monte um cubo/anel suspenso (ex: 3x3x3 ou 5x3x5) e clique direito — o vídeo toca nas 4 faces ao mesmo tempo com letreiro LED na base!",
+        "Controle Remoto Universal: aperte Shift + Clique Direito em qualquer telão para vincular e depois controle de qualquer lugar até 64 blocos (mesmo sentado na praia ou arquibancada!).",
+        "Home Theater 3D: coloque Caixas de Som até 48 blocos do telão e clique direito para vincular (Shift + Clique ou quebrar desvincula instantaneamente, sem som fantasma!)."
       ],
       "first_crafts": [
         {
-          "item": "Caixa de Som (JBL / Speaker)",
-          "jei": "speaker",
-          "desc": "Toca áudio em 3D ao redor do bloco (~2 segundos para iniciar). Perfeita para quiosques e casas."
+          "item": "Telão Arena 4 Lados (Jumbotron UFC)",
+          "jei": "jumbotron",
+          "desc": "Telão suspenso de 4 faces simultâneas + letreiro LED neon na base."
         },
         {
-          "item": "Telão de Cinema (Video Screen)",
-          "jei": "screen",
-          "desc": "Conecte vários blocos lado a lado para formar uma tela gigante com vídeo e áudio sincronizados."
+          "item": "Mesa de DJ Studio",
+          "jei": "dj_deck",
+          "desc": "Equalizador 3D holográfico + 6 botões SFX (Airhorn, Gongo UFC, Palmas, Bass Drop, Scratch, Laser)."
         },
         {
-          "item": "Controle / Jukebox Studio",
-          "jei": "jukebox",
-          "desc": "Controla playlist, volume, pausa e troca de faixas para todos os players próximos."
+          "item": "Refletor de Palco & Globo de Luz",
+          "jei": "stage_light",
+          "desc": "Feixes volumétricos que varrem o palco e pulsam na batida da música (clique para trocar o tema de cor!)."
+        },
+        {
+          "item": "TV Compacta Slim",
+          "jei": "compact_tv",
+          "desc": "Smart TV fina de mesa/parede (1x1 até 4x3) perfeita para casas e Tiki Bar."
+        },
+        {
+          "item": "Caixa Home Theater & Controle Remoto",
+          "jei": "tv_remote",
+          "desc": "Expanda o som estéreo 3D em até 48 blocos e controle tudo sentado de até 64 blocos!"
         }
       ],
       "progression": [
-        "Monte um Lounge na praia combinando Telão + Night Lights + espreguiçadeiras do Beachparty.",
-        "Ajuste o volume do MineRadio diretamente na tecla V (menu do Simple Voice Chat) se quiser deixar a música de fundo mais baixa."
+        "Monte uma Arena UFC com Telão Arena 4 Lados no teto, 4 Refletores no tema Vermelho & Ouro, Mesa de DJ no palco (Gongo UFC!) e Caixas Home Theater nas arquibancadas.",
+        "No Luau da Praia, coloque a TV Compacta no Tiki Bar, Globo de Luz no teto e ligue a Rádio 24h Groove Salad na aba Rádios 24h!",
+        "Equipe o Rádio Portátil (JBL) no slot de Cabeça ou Amuleto do Curios para ouvir YouTube e Rádios 24h enquanto minera ou voa de dragão!"
       ],
       "tips": [
-        "O áudio funciona integrado ao Simple Voice Chat (porta UDP 10172): aperte V no jogo e confira se o ícone do microfone/alto-falante está conectado.",
-        "Se a música parecer alta ou baixa demais, ajuste o volume individual no player do bloco ou nas configurações do Voice Chat.",
-        "Links diretos do YouTube carregam ainda mais rápido do que busca por texto."
+        "O áudio 3D estéreo funciona direto no seu PC sem precisar configurar Voice Chat — aperte K para mutar/desmutar instantaneamente.",
+        "Na aba YouTube, clique na estrela ★ ao lado de qualquer música para salvá-la na Playlist do Servidor e tocar tudo em sequência com 1 clique.",
+        "Você também pode colar qualquer link direto de rádio (.mp3 / Icecast / .mp4) na barra de busca!"
       ],
       "is_library": false,
       "id": "mineradio_studio_jbl_tel_o",

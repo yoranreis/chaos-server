@@ -1,20 +1,35 @@
 {
-  "version": "4.0.1",
+  "version": "4.1",
   "launcher_min_version": "3.0.0",
-  "title": "Praia & Luau",
-  "subtitle": "308 mods • Exploração, Magia, Dragões, Tecnologia e Praia com Telão 3D",
-  "date": "29/12/2026",
+  "title": "Arena & Show 2.0",
+  "subtitle": "308 mods • Telão Arena 4 Lados, Mesa DJ, Luzes Reativas, Rádios 24h e Áudio 3D",
+  "date": "31/12/2026",
   "server_ip": "chaos.jogar.io",
   "server_ping_host": "enx-cirion-36.enx.host",
   "server_ping_port": 10171,
   "highlights": [
-    "Nova área de Praia & Luau: espreguiçadeiras, Tiki Bar, coquetéis, coqueiros e churrasqueira",
-    "Iluminação noturna aconchegante ao redor do Telão (Night Lights + Beautify! + Benched)",
-    "MineRadio Studio atualizado: JBL 3D em 2s e Telão Cinema sincronizado sem cortes",
-    "Portas corrigidas e estabilidade reforçada no servidor (C2ME alpha removido)",
-    "Instalação completa automática: novos jogadores baixam todos os 309 mods em 1 clique"
+    "MineRadio Studio v2.0: Novo motor de áudio 3D estéreo no cliente (zero cortes no EnxadaHost!)",
+    "Telão Arena 4 Lados (Jumbotron UFC) com vídeo nas 4 faces simultâneas e letreiro LED neon",
+    "Mesa de DJ Studio com Equalizador 3D e 6 efeitos SFX ao vivo (Airhorn, Gongo UFC, Palmas, Bass Drop)",
+    "Refletores de Palco & Globo de Luz reativos à batida + TV Compacta Slim + Rádios Online 24h",
+    "Home Theater 3D corrigido (zero som fantasma!) + Controle Remoto vinculado de 64 blocos + Curios"
   ],
   "patches": [
+    {
+      "version": "4.1",
+      "date": "31/12/2026",
+      "title": "v4.1 — MineRadio Studio 2.0 (Arena & Show)",
+      "items": [
+        "+ Telão Arena 4 Lados (Jumbotron UFC): projeta o vídeo nas 4 faces + letreiro LED neon",
+        "+ Mesa de DJ Studio com equalizador 3D e 6 efeitos SFX (Airhorn, Gongo UFC, Palmas, Bass Drop, Scratch, Laser)",
+        "+ Refletores de Palco & Globo de Luz com feixes volumétricos que pulsam no ritmo da música",
+        "+ TV Compacta Slim para casas e Tiki Bar + 8 Estações de Rádio Online 24h em 1 clique",
+        "^ Novo motor de áudio 3D estéreo no cliente (elimina 100% o erro de travamento/bloqueio no servidor!)",
+        "^ Controle Remoto Universal: Shift+Clique vincula à tela (alcance 64 blocos sem precisar mirar!)",
+        "^ Rádio Portátil (JBL) compatível com slots do Curios (Cabeça e Amuleto)",
+        "* Home Theater corrigido: quebrar caixas de som remove o áudio na hora (zero som fantasma!)"
+      ]
+    },
     {
       "version": "4.0",
       "date": "29/12/2026",
@@ -68,12 +83,11 @@
     }
   ],
   "changelog": [
-    "=== v4.0 - PRAIA & LUAU (29/12/2026) ===",
-    "+ [Let's Do] Beachparty (Tiki Bar, espreguicadeiras, coqueteis, coqueiros)",
-    "+ [Let's Do] Camping (churrasqueira, barracas, luau)",
-    "+ Night Lights, Beautify!, Benched + Papyrus, Pretty Beaches",
-    "* Removido C2ME alpha do servidor (portas corrigidas!)",
-    "* Instalacao completa dos 309 mods habilitada no ChaosLauncher.exe!"
+    "=== v4.1 - ARENA & SHOW 2.0 (31/12/2026) ===",
+    "+ MineRadio Studio v2.0: Telao Arena 4 Lados (UFC), TV Compacta, Mesa DJ com SFX, Refletores e Globo de Luz",
+    "+ 8 Estacoes de Radio Online 24h + suporte a links diretos (.mp3/.mp4/Icecast) + Playlists Salvas",
+    "* Novo motor de audio 3D estereo no cliente (Telao nunca mais para de tocar no EnxadaHost!)",
+    "* Home Theater corrigido (zero som fantasma ao quebrar caixas) + Controle Remoto 64 blocos"
   ],
   "remove": [
     "letsdo-foundation-neoforge-1.1.3.jar",
@@ -85,7 +99,8 @@
     "shine-*.jar",
     "c2me-*.jar",
     "sable-*.jar",
-    "supermartijn642configlib-1.1.*.jar"
+    "supermartijn642configlib-1.1.*.jar",
+    "mineradio-neoforge-1.21.1-1.0.0.jar"
   ],
   "mods": [
     {
@@ -1377,10 +1392,10 @@
       "source": "modrinth"
     },
     {
-      "filename": "mineradio-neoforge-1.21.1-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/yoranreis/chaos-server/main/custom_mods/mineradio-neoforge-1.21.1-1.0.0.jar",
-      "sha256": "bf6f3fac33cc3104c4e56c2162fb6ce549129132214a673bfccf4e9248a376f8",
-      "size": 421369,
+      "filename": "mineradio-neoforge-1.21.1-2.0.0.jar",
+      "url": "https://raw.githubusercontent.com/yoranreis/chaos-server/main/custom_mods/mineradio-neoforge-1.21.1-2.0.0.jar",
+      "sha256": "0dc3ba9e505e20ff2940a3e050fe586272bb253f5e940913425e7dc3fbc00e72",
+      "size": 514561,
       "source": "github"
     },
     {
